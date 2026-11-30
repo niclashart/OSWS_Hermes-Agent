@@ -6,7 +6,7 @@ year: 2026
 score: 7
 rubric: {A: 1, B: 2, C: 2, D: 2, E: 2}
 axis: [Embedding]
-status: screened
+status: proposed
 screened: 2026-11-25
 source: https://huggingface.co/harims95/hobbylm-embed-140m
 summary: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/hf-harims95_hobbylm-embed-140m/summary.md
@@ -30,3 +30,4 @@ A 1 · B 2 · C 2 · D 2 · E 2 — no demonstrated win over existing defaults; 
 
 ## Status log
 - 2026-11-25 screened
+- 2026-11-30 weekly fit: proposed (config.yaml, Embedding axis)

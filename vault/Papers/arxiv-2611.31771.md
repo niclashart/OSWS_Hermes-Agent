@@ -6,7 +6,7 @@ year: 2026
 score: 8
 rubric: {A: 2, B: 2, C: 1, D: 2, E: 0}
 axis: [New-Techniques]
-status: screened
+status: fit
 screened: 2026-11-25
 source: https://arxiv.org/abs/2611.31771
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2611.31771/paper.pdf
@@ -31,3 +31,4 @@ New retrieval component: external-KG traversal (plan-then-parse) stage.
 
 ## Status log
 - 2026-11-25 screened
+- 2026-11-30 weekly fit: not expressible (new-axis.md)

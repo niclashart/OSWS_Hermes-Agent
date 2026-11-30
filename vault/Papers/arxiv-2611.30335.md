@@ -6,7 +6,7 @@ year: 2026
 score: 8
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 0}
 axis: [Evaluation]
-status: screened
+status: fit
 screened: 2026-11-25
 source: https://arxiv.org/abs/2611.30335
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2611.30335/paper.pdf
@@ -31,3 +31,4 @@ Would need a new dynamic-evaluation dataset-adapter type (simulated user + cachi
 
 ## Status log
 - 2026-11-25 screened
+- 2026-11-30 weekly fit: not expressible (new-axis.md)

@@ -6,7 +6,7 @@ year: 2026
 score: 8
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 2}
 axis: [Embedding]
-status: screened
+status: proposed
 screened: 2026-11-28
 source: https://huggingface.co/FrontiersMind/EmbeddingNandi-150M
 pdf: 
@@ -31,3 +31,4 @@ Directly expressible: `embedding_models: huggingface:FrontiersMind/EmbeddingNand
 
 ## Status log
 - 2026-11-28 screened (HF model: no PDF, mteb link absent)
+- 2026-11-30 weekly fit: proposed (config.yaml, Embedding axis)

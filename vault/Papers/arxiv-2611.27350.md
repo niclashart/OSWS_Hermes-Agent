@@ -6,7 +6,7 @@ year: 2026
 score: 8
 rubric: {A: 2, B: 2, C: 1, D: 1, E: 0}
 axis: [New-Techniques]
-status: screened
+status: fit
 screened: 2026-11-24
 source: https://arxiv.org/abs/2611.27350
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2611.27350/paper.pdf
@@ -31,3 +31,4 @@ Not expressible: no knowledge-graph retrieval, no evidence-intervention evaluati
 
 ## Status log
 - 2026-11-24 screened
+- 2026-11-30 weekly fit: not expressible (new-axis.md)

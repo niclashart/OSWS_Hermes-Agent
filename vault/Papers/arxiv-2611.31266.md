@@ -6,7 +6,7 @@ year: 2026
 score: 7
 rubric: {A: 2, B: 2, C: 1, D: 1, E: 1}
 axis: [Evaluation, RAG-System]
-status: screened
+status: fit
 screened: 2026-11-27
 source: https://arxiv.org/abs/2611.31266
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2611.31266/paper.pdf
@@ -35,3 +35,4 @@ A `benchmark_runs` setting with any-run/every-run aggregation of existing hit@k 
 
 ## Status log
 - 2026-11-27 screened
+- 2026-11-30 weekly fit: not expressible (new-axis.md)
