@@ -32,3 +32,4 @@ A 2 · B 2 · C 2 · D 2 · E 2 — long-context multilingual (Indic/Arabic) emb
 ## Status log
 - 2026-11-29 screened
 - 2026-11-30 weekly fit: proposed (config.yaml, Embedding axis)
+- 2026-11-30 impl-check: NIMBF partial, Blueprint missing

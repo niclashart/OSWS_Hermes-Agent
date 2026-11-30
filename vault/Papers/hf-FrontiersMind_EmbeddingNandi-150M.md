@@ -32,3 +32,4 @@ Directly expressible: `embedding_models: huggingface:FrontiersMind/EmbeddingNand
 ## Status log
 - 2026-11-28 screened (HF model: no PDF, mteb link absent)
 - 2026-11-30 weekly fit: proposed (config.yaml, Embedding axis)
+- 2026-11-30 impl-check: NIMBF partial, Blueprint missing

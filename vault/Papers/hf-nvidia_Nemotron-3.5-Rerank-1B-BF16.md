@@ -32,3 +32,4 @@ Text reranking: `huggingface:` CrossEncoder slot. Multimodal/page-image rerankin
 ## Status log
 - 2026-11-28 screened (HF model: no PDF, mteb link absent)
 - 2026-11-30 weekly fit: not expressible (new-axis.md)
+- 2026-11-30 impl-check: NIMBF exists, Blueprint missing

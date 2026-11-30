@@ -36,3 +36,4 @@ Not slot-ready: needs a new provider (custom index over routing/value vectors) â
 ## Status log
 - 2026-11-27 screened
 - 2026-11-30 weekly fit: not expressible (new-axis.md)
+- 2026-11-30 impl-check: NIMBF not-applicable, Blueprint not-applicable
