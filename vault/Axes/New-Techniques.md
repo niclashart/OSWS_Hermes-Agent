@@ -6,6 +6,7 @@ tags: [rag-radar, axis]
 Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 
 ## Papers
+- [[2611.39979]] — TempoRAG: temporal policy router + date-window retrieval for time-sensitive QA (8)
 - [[arxiv-2611.06481]] — ArcRAG: query-local graph interface induction, construction-agnostic graph retrieval (8)
 - [[arxiv-2611.05900]] — Weaver: memory-graph incremental retrieval for personalized RAG (7)
 - [[2610.29933]] — ThreadRAG: semantic-topology graph + energy-driven pathfinding, +14.4% EM HotpotQA (8)
