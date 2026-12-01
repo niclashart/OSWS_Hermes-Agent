@@ -11,3 +11,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2611.08306]] — GINGER ANNS library: 1.8× QPS at 95% recall, 2.6× less memory via Nested TurboQuant (7)
 
 - [[arxiv-2611.20758]] — Unified hybrid dense-sparse graph index: dynamic query weights without index rebuild (7)
+- [[2611.38297]] — LARR: locality-aware vector placement/routing on geo-distributed SQL (7)

@@ -43,3 +43,5 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2611.33428]] — part-level abstention eval: unsupported-claim 0.71/0.90→0.00/0.06 with one grounded instruction (8)
 - [[arxiv-2611.31269]] — LM-judge reliability: κ 0.98 with reference key, collapses to 0.56/0.1 without; rankings invert (7)
 - [[arxiv-2611.31266]] — multi-run eval: retrieval hit 69.4% any-run vs 50.9% every-run; retrieval = 43.9% of divergence (7)
+- [[2611.37140]] — Resolution blind spot: judge power analysis + self-prefix embedding-testing pitfall (8)
+- [[2611.36485]] — RAG generators game RAGAS-style reference-free judges (8)

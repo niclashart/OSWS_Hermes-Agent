@@ -24,3 +24,6 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2611.33844]] — Cacheable coarse scorers before rerankers: +4.02-9.43pp accuracy at 1.57-1.88x speed (8)
 - [[hf-dotproductx_breadbowl-embed-v1.3]] — reranking from stored slot vectors, no model pass; level with Qwen3 0.6B stack, +5.5 DL20 (8)
 - [[hf-nvidia_Nemotron-3.5-Rerank-1B-BF16]] — 1.6B multilingual+multimodal reranker, beats Qwen3-VL-Reranker-2B on ViDoRe V3 (8)
+- [[2611.38368]] — MGCR: margin-gated cascade reranking, negative result vs fixed top-k (7)
+- [[2611.37664]] — Jev reproducibility: decision-model reranker, GPT-4o-mini-level at 28x speedup (7)
+- [[2611.35121]] — Decision models as rerankers: match commercial APIs at 20-45% cost (7)

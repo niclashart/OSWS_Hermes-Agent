@@ -65,3 +65,7 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2611.31771]] — dense retrieval interleaved with SPARQL-planned (parsed, not executed) Wikidata traversal (8)
 - [[arxiv-2611.30588]] — subgraph-similarity Graph RAG for maintenance, 8 months in production (7)
 - [[arxiv-2611.30335]] — dynamic multi-hop multi-turn RAG evaluation via user simulation with conversation caching (8)
+- [[2611.37839]] — Single-pass document assessment captures the full gain of context selection (8)
+- [[2611.36774]] — CLASH: contradiction-aware retrieval + context-enriched reranking (7)
+- [[2611.36773]] — ShieldRAG: multi-stage corpus-poisoning defense loop (7)
+- [[2611.35414]] — SHREK: training-free KG hop-chain retrieval, within 1.1 F1 of HippoRAG 2 (8)
