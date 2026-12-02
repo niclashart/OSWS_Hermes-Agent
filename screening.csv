@@ -96,3 +96,4 @@ date,id,source,title,score,A,B,C,D,E,decision,reason
 2026-12-01,arxiv-2611.35056,arxiv,"Capturing Design Intent Before The Code",4,1,1,1,2,0,logged,"A=1: SE design-phase tool using LightRAG, marginal to RAG-NIMBF benchmarking"
 2026-12-01,gh-lancedb_lancedb-v0.42.1,github-release,"lancedb/lancedb v0.42.1",0,0,0,0,0,0,logged,"release: no new capability (bug fixes only)"
 2026-12-01,gh-lancedb_lancedb-v0.42.0,github-release,"lancedb/lancedb v0.42.0",0,0,0,0,0,0,logged,"release: no new capability (bug fixes only)"
+2026-12-02,arxiv-2611.40001,s2-citer:RAGAS,"Poisoning the Evidence: Document and Data Attacks on LLM-driven Retrieval-Assisted Analytical Process-Property Model Generation",4,1,1,0,1,1,logged,"A=1 marginal axis fit; single-domain benchmark; no code"
