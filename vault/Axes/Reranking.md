@@ -27,3 +27,5 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[2611.38368]] — MGCR: margin-gated cascade reranking, negative result vs fixed top-k (7)
 - [[2611.37664]] — Jev reproducibility: decision-model reranker, GPT-4o-mini-level at 28x speedup (7)
 - [[2611.35121]] — Decision models as rerankers: match commercial APIs at 20-45% cost (7)
+- [[arxiv-2612.01429]] — Yuanbao-Reranker v1.5: pruned decoder rerankers, -31-49% FLOPs at ≤2.06 nDCG cost (7)
+- [[arxiv-2612.00868]] — Instinct-Reranker: P(yes) rerankers doubling as decision gates, 0.8B-4B on HF (7)

@@ -45,3 +45,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2611.31266]] — multi-run eval: retrieval hit 69.4% any-run vs 50.9% every-run; retrieval = 43.9% of divergence (7)
 - [[2611.37140]] — Resolution blind spot: judge power analysis + self-prefix embedding-testing pitfall (8)
 - [[2611.36485]] — RAG generators game RAGAS-style reference-free judges (8)
+- [[arxiv-2612.01982]] — bootstrap significance + oracle bounds for retrieval-strategy comparison (7)

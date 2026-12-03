@@ -15,3 +15,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2611.09040]] — MV-IVF: native IVF index over multi-vector point clouds, 8x latency / 173x QPS at 90% Recall@10 (8)
 
 - [[arxiv-2611.22425]] — Learned multigranular memory retrieval selects source + read length under a token budget (7)
+- [[arxiv-2612.01982]] — Sinhala QA: hybrid > dense > sparse; oracle gap shows retrieval-error ceiling (7)
