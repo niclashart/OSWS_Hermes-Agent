@@ -146,3 +146,8 @@ date,id,source,title,score,A,B,C,D,E,decision,reason
 2026-12-04,gh-langchain-ai_langchain-langchain-anthropic==1.8.0,github-release,"langchain-ai/langchain langchain-anthropic==1.8.0",0,0,0,0,0,0,logged,"release: no new capability"
 2026-12-04,gh-ollama_ollama-v0.40.21,github-release,"ollama/ollama v0.40.21",6,1,0,1,2,2,logged,"Qwen4-35B-A3B usable as ollama: generator value, but no benchmark numbers vs current default; B=0"
 2026-12-04,gh-ollama_ollama-v0.40.20,github-release,"ollama/ollama v0.40.20",5,1,0,1,1,2,logged,"Medgemma 2 / Molmo 3 multimodal generators, no retrieval benchmark numbers; B=0"
+2026-12-05,arxiv-2612.05459,s2-citer:ARES,"Evaluating Enterprise Agents From the Traces They Leave",4,1,0,1,1,1,logged,"survey: A max 1, B=0 per rubric; post-hoc agent-trace eval framework (Syllo-Eval), needs external observability platform, no new RAG pipeline axis value"
+2026-12-05,gh-langchain-ai_langchain-langchain==1.5.3.dev1,github-release,"langchain-ai/langchain langchain==1.5.3.dev1",0,0,0,0,0,0,logged,"release: no new capability"
+2026-12-05,gh-langchain-ai_langchain-langchain-openai==1.8.7,github-release,"langchain-ai/langchain langchain-openai==1.8.7",0,0,0,0,0,0,logged,"release: no new capability"
+2026-12-05,gh-langchain-ai_langchain-langchain-core==1.9.1,github-release,"langchain-ai/langchain langchain-core==1.9.1",0,0,0,0,0,0,logged,"release: no new capability"
+2026-12-05,gh-langchain-ai_langchain-langchain-anthropic==1.9.0,github-release,"langchain-ai/langchain langchain-anthropic==1.9.0",0,0,0,0,0,0,logged,"release: no new capability"
