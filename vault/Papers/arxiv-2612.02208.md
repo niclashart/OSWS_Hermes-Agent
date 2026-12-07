@@ -34,3 +34,4 @@ Abstention partially via `abstain_strict`; scope contract / grounding verifier a
 ## Status log
 - 2026-12-03 screened
 - 2026-12-07 fit-check: fit
+- 2026-12-09 impl-check: NIMBF missing, Blueprint partial
