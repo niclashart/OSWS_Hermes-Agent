@@ -6,7 +6,7 @@ year: 2026
 score: 8
 rubric: {A: 2, B: 2, C: 1, D: 2, E: 1}
 axis: [New-Techniques, Reranking]
-status: screened
+status: fit
 screened: 2026-12-03
 source: https://arxiv.org/abs/2611.41367
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2611.41367/paper.pdf
@@ -33,3 +33,4 @@ Reranking arm expressible (`reranker_models: [null, huggingface:BAAI/bge-reranke
 
 ## Status log
 - 2026-12-03 screened
+- 2026-12-07 fit-check: fit

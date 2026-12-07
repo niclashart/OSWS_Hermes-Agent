@@ -6,7 +6,7 @@ year: 2026
 score: 7
 rubric: {A: 2, B: 2, C: 1, D: 2, E: 1}
 axis: [Reranking]
-status: screened
+status: rejected
 screened: 2026-12-03
 source: https://arxiv.org/abs/2612.01429
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.01429/paper.pdf
@@ -33,3 +33,4 @@ Needs a decoder-reranker provider; models screened separately (scored below 7 du
 
 ## Status log
 - 2026-12-03 screened
+- 2026-12-07 fit-check: rejected — decoder-based rerankers need the same new reranker provider (not CrossEncoder); non-OSI license; gap already recorded

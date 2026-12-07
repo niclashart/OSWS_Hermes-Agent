@@ -6,7 +6,7 @@ year: 2026
 score: 7
 rubric: {A: 2, B: 2, C: 1, D: 2, E: 2}
 axis: [Retrieval, Embedding, Evaluation]
-status: screened
+status: proposed
 screened: 2026-12-03
 source: https://arxiv.org/abs/2612.01982
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.01982/paper.pdf
@@ -33,3 +33,4 @@ A 2 · B 2 · C 1 · D 2 · E 2 — dense/mmr expressible; true hybrid fusion mi
 
 ## Status log
 - 2026-12-03 screened
+- 2026-12-07 fit-check: proposed

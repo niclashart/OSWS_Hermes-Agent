@@ -6,7 +6,7 @@ year: 2026
 score: 7
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 1}
 axis: [Reranking]
-status: screened
+status: fit
 screened: 2026-12-03
 source: https://arxiv.org/abs/2612.00868
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.00868/paper.pdf
@@ -31,3 +31,4 @@ Needs a new reranker provider (task-instruction prompts); score-threshold contex
 
 ## Status log
 - 2026-12-03 screened
+- 2026-12-07 fit-check: fit
