@@ -36,3 +36,5 @@
 {"ts": "2026-12-03T06:01:49Z", "new": 36, "pending": 36, "woke": true}
 {"ts": "2026-12-04T06:00:46Z", "new": 15, "pending": 19, "woke": true}
 {"ts": "2026-12-05T06:01:45Z", "new": 5, "pending": 5, "woke": true}
+{"ts": "2026-12-06T06:01:51Z", "new": 0, "pending": 0, "woke": false}
+{"ts": "2026-12-07T06:01:13Z", "new": 1, "pending": 1, "woke": true}

@@ -151,3 +151,4 @@ date,id,source,title,score,A,B,C,D,E,decision,reason
 2026-12-05,gh-langchain-ai_langchain-langchain-openai==1.8.7,github-release,"langchain-ai/langchain langchain-openai==1.8.7",0,0,0,0,0,0,logged,"release: no new capability"
 2026-12-05,gh-langchain-ai_langchain-langchain-core==1.9.1,github-release,"langchain-ai/langchain langchain-core==1.9.1",0,0,0,0,0,0,logged,"release: no new capability"
 2026-12-05,gh-langchain-ai_langchain-langchain-anthropic==1.9.0,github-release,"langchain-ai/langchain langchain-anthropic==1.9.0",0,0,0,0,0,0,logged,"release: no new capability"
+2026-12-07,gh-langchain-ai_langchain-langchain-core==1.9.2,github-release,"langchain-ai/langchain langchain-core==1.9.2",0,0,0,0,0,0,logged,"release: no new capability"
