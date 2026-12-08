@@ -29,3 +29,6 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[2611.35121]] — Decision models as rerankers: match commercial APIs at 20-45% cost (7)
 - [[arxiv-2612.01429]] — Yuanbao-Reranker v1.5: pruned decoder rerankers, -31-49% FLOPs at ≤2.06 nDCG cost (7)
 - [[arxiv-2612.00868]] — Instinct-Reranker: P(yes) rerankers doubling as decision gates, 0.8B-4B on HF (7)
+
+- [[arxiv-2612.08384]] — Setaccio: 135M Italian cross-encoder, 2.3x faster than bge-reranker-v2-m3 on CPU, on par up to 300M (7)
+- [[arxiv-2612.06892]] — GBR: training-free bridge-entity reranking for multi-hop, recall@5 best in all 48 comparisons (8)

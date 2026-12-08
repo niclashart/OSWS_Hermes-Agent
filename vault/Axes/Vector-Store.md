@@ -12,3 +12,5 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 
 - [[arxiv-2611.20758]] — Unified hybrid dense-sparse graph index: dynamic query weights without index rebuild (7)
 - [[2611.38297]] — LARR: locality-aware vector placement/routing on geo-distributed SQL (7)
+
+- [[arxiv-2612.07423]] — EdgeVDB: 324 KB embedded vector DB, 0.994 recall@10 in 0.48 ms on Android (7)

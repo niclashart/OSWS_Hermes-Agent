@@ -46,3 +46,5 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[2611.37140]] — Resolution blind spot: judge power analysis + self-prefix embedding-testing pitfall (8)
 - [[2611.36485]] — RAG generators game RAGAS-style reference-free judges (8)
 - [[arxiv-2612.01982]] — bootstrap significance + oracle bounds for retrieval-strategy comparison (7)
+
+- [[arxiv-2612.09880]] — CEAP: source-bound, token-budgeted evidence evaluation protocol for multi-hop RAG (7)
