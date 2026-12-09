@@ -48,3 +48,6 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.01982]] — bootstrap significance + oracle bounds for retrieval-strategy comparison (7)
 
 - [[arxiv-2612.09880]] — CEAP: source-bound, token-budgeted evidence evaluation protocol for multi-hop RAG (7)
+- [[arxiv-2612.13449]] — deterministic-first enterprise RAG: 4B local model 125/125 certification, zero confabulated values (8)
+- [[arxiv-2612.12984]] — claims extracted from retrieved docs beat raw docs as generator input, but cannot replace a stronger generator (8)
+- [[arxiv-2612.11688]] — GEX/GDM: grounding-gated execution metrics — public EX overstates text-to-SQL RAG by up to 40pp (8)

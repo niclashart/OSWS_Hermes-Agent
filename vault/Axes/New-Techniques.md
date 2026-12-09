@@ -83,3 +83,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[2612.05129]] — Mem-∞: test-time evolving memory embedding models, LoCoMo 95.0% (8)
 - [[2612.02851]] — LLM-compiled wiki beats RAG on cross-topic QA at matched budget (7)
 - [[2611.41053]] — Reference-free completeness framework for retrieval tuning (7)
+- [[arxiv-2612.11687]] — KG-grounded agentic navigation + deterministic executor beats RAG by 3.9-25.0 F1 on real clinical coding (8)
