@@ -51,3 +51,6 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.13449]] — deterministic-first enterprise RAG: 4B local model 125/125 certification, zero confabulated values (8)
 - [[arxiv-2612.12984]] — claims extracted from retrieved docs beat raw docs as generator input, but cannot replace a stronger generator (8)
 - [[arxiv-2612.11688]] — GEX/GDM: grounding-gated execution metrics — public EX overstates text-to-SQL RAG by up to 40pp (8)
+- [[2612.15364]] — Framework with parallel clean and poisoned vector stores that isolates document supply-cha... (8)
+- [[2612.14597]] — Retest protocol after document updates: rebuild post-update requests, reuse previous outpu... (9)
+- [[2612.14246]] — Formalizes GraphRAG retrieval as query-to-graph mapping, propagation, graph-to-text projec... (8)

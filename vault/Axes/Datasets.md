@@ -23,3 +23,6 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 
 - [[arxiv-2611.21823]] — Persian legal RAG benchmark with citation grounding + graph retrieval (+8pp recall) (8)
 - [[arxiv-2611.22509]] — Multimodal intent-to-product retrieval benchmark with multi-category solutions (9)
+- [[2612.15217]] — 486-question benchmark for closed-book factual knowledge of OT devices with an oracle-RAG ... (8)
+- [[2612.14861]] — Defines evidence spread (angular radius enclosing gold passages) as a difficulty axis; 31k... (8)
+- [[2612.14537]] — Benchmark of citation-grounded claim verification (real but misused sources) comparing sta... (8)

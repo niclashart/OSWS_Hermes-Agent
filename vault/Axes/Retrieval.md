@@ -16,3 +16,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 
 - [[arxiv-2611.22425]] — Learned multigranular memory retrieval selects source + read length under a token budget (7)
 - [[arxiv-2612.01982]] — Sinhala QA: hybrid > dense > sparse; oracle gap shows retrieval-error ceiling (7)
+- [[2612.08363]] — Similarity notion over structured + unstructured data with an abstain threshold: retrieve ... (7)
