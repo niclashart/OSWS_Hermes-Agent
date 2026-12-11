@@ -90,3 +90,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[2612.14550]] — Complexity classifier routes legal queries to specialized reasoning workflows; coherence-d... (8)
 - [[2612.14415]] — Composes complete evidence chains from a reusable document-level evidence index and prefil... (8)
 - [[2612.14279]] — Attention-free input-side selector removes low-utility context before prefill using offlin... (8)
+- [[arxiv-2612.16054]] — Four-layer neurosymbolic hyperontology RAG: n-ary hyperedges + CRT indexing beats BM25 by ~14 pp on PubMedQA, 91.7% multi-hop (8)
