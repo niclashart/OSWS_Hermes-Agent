@@ -6,7 +6,7 @@ year: 2026
 score: 7
 rubric: {A: 1, B: 2, C: 2, D: 2, E: 2}
 axis: [Reranking]
-status: screened
+status: proposed
 screened: 2026-12-08
 source: https://arxiv.org/abs/2612.08384
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.08384/paper.pdf
@@ -31,3 +31,4 @@ A 1 · B 2 · C 2 · D 2 · E 2 — domain/language-specific (Italian), but Seta
 
 ## Status log
 - 2026-12-08 screened
+- 2026-12-14 fit-check: expressible (reranker axis) -> proposals/arxiv-2612.08384/config.yaml

@@ -6,7 +6,7 @@ year: 2026
 score: 8
 rubric: {A: 2, B: 1, C: 2, D: 2, E: 1}
 axis: [New-Techniques]
-status: screened
+status: fit
 screened: 2026-12-11
 source: https://arxiv.org/abs/2612.16054
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.16054/paper.pdf

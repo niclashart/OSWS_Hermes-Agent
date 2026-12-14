@@ -6,7 +6,7 @@ year: 2026
 score: 7
 rubric: {A: 2, B: 2, C: 2, D: 1, E: 0}
 axis: [Vector-Store]
-status: screened
+status: fit
 screened: 2026-12-08
 source: https://arxiv.org/abs/2612.07423
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.07423/paper.pdf
