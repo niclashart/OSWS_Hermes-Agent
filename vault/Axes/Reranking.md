@@ -34,3 +34,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.06892]] — GBR: training-free bridge-entity reranking for multi-hop, recall@5 best in all 48 comparisons (8)
 - [[arxiv-2612.10866]] — ReLI: SAE sparse candidate retrieval + reconstruct-then-MaxSim reranking, 3.4-38.9x storage cut at ~baseline quality (8)
 - [[2612.13986]] — Correctness-checked benchmark of CPU MaxSim kernels for ColBERT-style reranking; finds ker... (9)
+- [[arxiv-2612.18476]] — AGLET: anchor-guided tuning stops evidence loss in listwise reranking with deeper candidate pools (8)
