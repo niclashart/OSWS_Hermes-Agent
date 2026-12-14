@@ -31,3 +31,4 @@ Not expressible today: needs an LLM-listwise reranker provider + reranker candid
 
 ## Status log
 - 2026-12-14 screened
+- 2026-12-14 impl-check: NIMBF partial, Blueprint not-applicable

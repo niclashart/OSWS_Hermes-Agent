@@ -32,3 +32,4 @@ Benchmark against `recursive`/`token`/existing `semantic` (percentile) chunking;
 
 ## Status log
 - 2026-12-14 screened
+- 2026-12-14 impl-check: NIMBF missing, Blueprint missing

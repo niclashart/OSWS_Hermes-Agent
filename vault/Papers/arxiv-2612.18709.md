@@ -32,3 +32,4 @@ Needs new RAG-System adapter value (hierarchical summarization chain) + evidence
 
 ## Status log
 - 2026-12-14 screened
+- 2026-12-14 impl-check: NIMBF partial, Blueprint missing
