@@ -35,3 +35,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.10866]] — ReLI: SAE sparse candidate retrieval + reconstruct-then-MaxSim reranking, 3.4-38.9x storage cut at ~baseline quality (8)
 - [[2612.13986]] — Correctness-checked benchmark of CPU MaxSim kernels for ColBERT-style reranking; finds ker... (9)
 - [[arxiv-2612.18476]] — AGLET: anchor-guided tuning stops evidence loss in listwise reranking with deeper candidate pools (8)
+- [[hf-Yuanbao-Search_Yuanbao-Reranker-0.6B]] — Qwen3-based 0.6B reranker, +4.03 avg over Qwen3-Reranker-0.6B on five panels (10)

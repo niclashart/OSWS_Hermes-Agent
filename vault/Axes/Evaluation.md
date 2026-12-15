@@ -54,3 +54,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[2612.15364]] — Framework with parallel clean and poisoned vector stores that isolates document supply-cha... (8)
 - [[2612.14597]] — Retest protocol after document updates: rebuild post-update requests, reuse previous outpu... (9)
 - [[2612.14246]] — Formalizes GraphRAG retrieval as query-to-graph mapping, propagation, graph-to-text projec... (8)
+- [[arxiv-2612.19806]] — Near-miss context contamination + language-asymmetric evidence arbitration as generator robustness metrics (8)
