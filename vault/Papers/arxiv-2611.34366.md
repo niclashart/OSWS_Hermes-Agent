@@ -7,6 +7,7 @@ score: 7
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 1}
 axis: [Chunking]
 status: fit
+gap: ingestion-llm-enrichment
 screened: 2026-11-26
 source: https://arxiv.org/abs/2611.34366
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2611.34366/paper.pdf
@@ -32,3 +33,4 @@ Contextual prefix generation at ingestion not expressible → `new-axis.md` cand
 ## Status log
 - 2026-11-26 screened
 - 2026-11-30 weekly fit: not expressible (new-axis.md)
+- 2026-12-15 gap → [[ingestion-llm-enrichment]]

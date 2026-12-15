@@ -7,6 +7,7 @@ score: 8
 rubric: {A: 2, B: 1, C: 2, D: 2, E: 1}
 axis: [New-Techniques]
 status: fit
+gap: graph-retrieval
 screened: 2026-12-11
 source: https://arxiv.org/abs/2612.16054
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.16054/paper.pdf
@@ -32,3 +33,4 @@ Not expressible today (Graph RAG is on the not-expressible list) → candidate n
 
 ## Status log
 - 2026-12-11 screened
+- 2026-12-15 gap → [[graph-retrieval]]

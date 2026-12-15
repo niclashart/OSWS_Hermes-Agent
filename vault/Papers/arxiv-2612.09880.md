@@ -7,6 +7,7 @@ score: 7
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 1}
 axis: [Evaluation]
 status: fit
+gap: context-compression-selection
 screened: 2026-12-08
 source: https://arxiv.org/abs/2612.09880
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.09880/paper.pdf
@@ -31,3 +32,4 @@ New evaluation component (evidence-budget metric) needed → likely `new-axis.md
 
 ## Status log
 - 2026-12-08 screened
+- 2026-12-15 gap → [[context-compression-selection]]

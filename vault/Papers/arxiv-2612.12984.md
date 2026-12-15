@@ -7,6 +7,7 @@ score: 8
 rubric: {A: 2, B: 2, C: 1, D: 2, E: 1}
 axis: [Evaluation]
 status: screened
+gap: context-compression-selection
 screened: 2026-12-09
 source: https://arxiv.org/abs/2612.12984
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.12984/paper.pdf
@@ -31,3 +32,4 @@ Context compression / claim extraction before generation is explicitly listed as
 
 ## Status log
 - 2026-12-09 screened
+- 2026-12-15 gap → [[context-compression-selection]]

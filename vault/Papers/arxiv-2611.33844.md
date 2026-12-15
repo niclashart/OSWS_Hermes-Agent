@@ -7,6 +7,7 @@ score: 8
 rubric: {A: 2, B: 2, C: 1, D: 2, E: 1}
 axis: [Reranking]
 status: fit
+gap: llm-reranker-cascade
 screened: 2026-11-26
 source: https://arxiv.org/abs/2611.33844
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2611.33844/paper.pdf
@@ -33,3 +34,4 @@ Needs multi-stage reranking / per-stage candidate budgets / RRF fusion → `new-
 ## Status log
 - 2026-11-26 screened
 - 2026-11-30 weekly fit: not expressible (new-axis.md)
+- 2026-12-15 gap → [[llm-reranker-cascade]]

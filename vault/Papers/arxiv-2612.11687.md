@@ -7,6 +7,7 @@ score: 8
 rubric: {A: 2, B: 2, C: 2, D: 1, E: 1}
 axis: [New-Techniques]
 status: fit
+gap: graph-retrieval
 screened: 2026-12-09
 source: https://arxiv.org/abs/2612.11687
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.11687/paper.pdf
@@ -31,3 +32,4 @@ Graph RAG / knowledge-graph retrieval is explicitly not expressible → New-Tech
 
 ## Status log
 - 2026-12-09 screened
+- 2026-12-15 gap → [[graph-retrieval]]

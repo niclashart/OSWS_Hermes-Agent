@@ -1,7 +1,7 @@
 ---
 name: rag-radar
 description: Screen new RAG research for RAG-NIMBF — score with rubric, summarise relevant papers, maintain the Obsidian vault, propose config.yaml experiments in a weekly fit check, propose code for RAG-NIMBF and Enterprise_RAG_Blueprint in a weekly implementation check, write monthly gap reports.
-version: 1.2.0
+version: 1.3.0
 author: Niclas Hart
 metadata:
   hermes:
@@ -18,6 +18,8 @@ References (read before scoring / proposing):
 - `reference/full-grid-example.yaml` — real RAG-NIMBF config schema
 - `reference/proposal-template.yaml` — template for proposals
 - `vault/Templates/paper-note.md` — template for vault notes
+- `vault/Templates/gap-note.md` — template for gap backlog notes
+- `vault/Gaps/` — gap backlog: one note per RAG-NIMBF capability gap, collecting all papers that need it
 
 ## Runtime constraints (cron, no user present)
 - Do NOT install packages (`pip`, `uv`, `apt`) and do NOT run inline scripts (`python -c`, `sh -c`, `node -e`);
@@ -61,13 +63,25 @@ References (read before scoring / proposing):
      (baseline vs. variant), keep everything else single-valued, fill the HYPOTHESIS header with a falsifiable,
      quantitative claim derived from the paper's reported numbers (metric, threshold in pp, dataset). Use only
      values listed as supported. Set vault note `status: proposed`.
-   - **new technique, not expressible** → `proposals/<id>/new-axis.md`: what RAG-NIMBF would need
-     (new config key, component, adapter), estimated effort. Set `status: fit`.
+   - **new technique, not expressible** → gap backlog, **one note per gap, not per paper**:
+     a. Read `vault/Gaps/Gaps.md` and the matching gap notes. A gap = one missing RAG-NIMBF capability
+        (config key / component / adapter), e.g. `hybrid-fusion`, `graph-retrieval`, `reranker-cascade`.
+     b. If an existing gap covers the paper → append one evidence row to its `## Evidence` table
+        (paper link, date, score, verbatim quote with section), add anything the paper needs beyond the
+        existing `## What RAG-NIMBF would need` list, increase `papers` in the frontmatter by 1, set `updated`.
+     c. Only if no gap fits → create `vault/Gaps/<gap-slug>.md` from `vault/Templates/gap-note.md`
+        (slug: lowercase, hyphenated, names the capability, not the paper).
+     d. Vault note of the paper: `status: fit`, `gap: <gap-slug>`, status log `- <date> fit → [[<gap-slug>]]`.
+     e. Rewrite the table in `vault/Gaps/Gaps.md`: one row per gap (`[[slug]]`, axis, papers, effort,
+        status, updated), sorted by papers descending.
+     Gap notes are committed on `main` together with the vault status edits (step 3), never on the
+     proposal branch. Do not write `proposals/<id>/new-axis.md` any more (the existing ones are history).
    - **not useful after all** → set `status: rejected` with one-line reason in the status log.
-3. Vault status edits and `metrics/weekly.csv` are committed on `main` (`note: weekly status`).
-4. Proposals: `git checkout -b proposal/<YYYY-Www>` from `main`, add only `proposals/`, commit
+3. Vault status edits, gap notes and `metrics/weekly.csv` are committed on `main` (`note: weekly status`).
+4. Proposals (only if at least one `config.yaml` was written): `git checkout -b proposal/<YYYY-Www>` from `main`, add only `proposals/`, commit
    (`proposal: <ids>`), `git push -u origin proposal/<YYYY-Www>`, then `git checkout main`.
-5. Final answer: list of proposals with hypothesis, list of rejects with reason, and the compare link
+5. Final answer: list of proposals with hypothesis, gap updates (`<gap-slug>: +<n> paper(s), now <papers>`; mark new gaps
+   with `NEW`), list of rejects with reason, and the compare link
    `https://github.com/niclashart/OSWS_Hermes-Agent/compare/main...proposal/<YYYY-Www>?expand=1`.
    If there are no candidates, answer `RAG Radar weekly: no candidates.` instead of these lists.
    Always end the answer with one line `Self-eval <week>: collected <n>, skipped <s>/<runs> runs,
@@ -75,7 +89,8 @@ References (read before scoring / proposing):
    (values from the pre-script output, `n/a` where missing).
 
 ## Mode 3 — Monthly gap report (job `radar-monthly`)
-1. Inputs: `screening.csv` rows and vault notes of the previous calendar month, plus `vault/Axes/New-Techniques.md`.
+1. Inputs: `screening.csv` rows and vault notes of the previous calendar month, `vault/Axes/New-Techniques.md`
+   and the gap backlog `vault/Gaps/` (use it as the basis of the **Gaps** ranking: papers × feasibility).
 2. Write `reports/<YYYY-MM>-gap.md` and a copy `vault/Reports/<YYYY-MM>-gap.md`:
    - counts (screened / relevant / proposed / merged),
    - **Self-evaluation** — the rows of `metrics/weekly.csv` for that month as a table, plus month totals

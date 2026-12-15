@@ -7,6 +7,7 @@ score: 9
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 1}
 axis: [Evaluation]
 status: fit
+gap: evaluation-run-protocols
 screened: 2026-11-07
 source: https://arxiv.org/abs/2611.03725
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2611.03725/paper.pdf
@@ -33,3 +34,4 @@ Not expressible as pure config: needs a fault-localization evaluation component 
 - 2026-11-07 screened
 - 2026-11-09 fit check: not expressible — new-axis.md on proposal/2026-W46
 - 2026-11-11 impl-check: see implementations/2026-W46/arxiv-2611.03725.md
+- 2026-12-15 gap → [[evaluation-run-protocols]]

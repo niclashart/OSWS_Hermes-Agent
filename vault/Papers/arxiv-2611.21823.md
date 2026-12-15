@@ -7,6 +7,7 @@ score: 8
 rubric: {A: 1, B: 2, C: 2, D: 2, E: 1}
 axis: [Datasets]
 status: fit
+gap: graph-retrieval
 screened: 2026-11-19
 source: https://arxiv.org/abs/2611.21823
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2611.21823/paper.pdf
@@ -36,3 +37,4 @@ Datasets axis: hf-generic adapter may load TUSI-QA if fields map (dataset_questi
 ## Status log
 - 2026-11-19 screened
 - 2026-11-23 weekly fit: fit
+- 2026-12-15 gap → [[graph-retrieval]]

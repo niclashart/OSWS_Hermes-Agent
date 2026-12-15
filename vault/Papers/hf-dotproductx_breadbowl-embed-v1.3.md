@@ -7,6 +7,7 @@ score: 8
 rubric: {A: 2, B: 2, C: 2, D: 1, E: 1}
 axis: [Embedding, Reranking, New-Techniques]
 status: fit
+gap: late-interaction-retrieval
 screened: 2026-11-27
 source: https://huggingface.co/dotproductx/breadbowl-embed-v1.3
 pdf: ""
@@ -37,3 +38,4 @@ Not slot-ready: needs a new provider (custom index over routing/value vectors) â
 - 2026-11-27 screened
 - 2026-11-30 weekly fit: not expressible (new-axis.md)
 - 2026-11-30 impl-check: NIMBF not-applicable, Blueprint not-applicable
+- 2026-12-15 gap â†’ [[late-interaction-retrieval]]

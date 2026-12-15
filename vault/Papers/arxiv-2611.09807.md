@@ -7,6 +7,7 @@ score: 8
 rubric: {A: 2, B: 2, C: 2, D: 1, E: 1}
 axis: [New-Techniques]
 status: fit
+gap: conversational-memory
 screened: 2026-11-09
 source: https://arxiv.org/abs/2611.09807
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2611.09807/paper.pdf
@@ -33,3 +34,4 @@ Not expressible: needs a memory/compaction component (new axis candidate).
 - 2026-11-09 screened
 - 2026-11-09 fit check: not expressible — new-axis.md on proposal/2026-W46
 - 2026-11-11 impl-check: see implementations/2026-W46/arxiv-2611.09807.md
+- 2026-12-15 gap → [[conversational-memory]]

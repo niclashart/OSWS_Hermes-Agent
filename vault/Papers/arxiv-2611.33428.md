@@ -7,6 +7,7 @@ score: 8
 rubric: {A: 2, B: 1, C: 2, D: 2, E: 1}
 axis: [Evaluation, Prompting]
 status: fit
+gap: grounding-abstention-metrics
 screened: 2026-11-27
 source: https://arxiv.org/abs/2611.33428
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2611.33428/paper.pdf
@@ -34,3 +35,4 @@ Grounded vs. default condition = existing `abstain_strict` vs. default prompt. P
 ## Status log
 - 2026-11-27 screened
 - 2026-11-30 weekly fit: not expressible (new-axis.md)
+- 2026-12-15 gap → [[grounding-abstention-metrics]]

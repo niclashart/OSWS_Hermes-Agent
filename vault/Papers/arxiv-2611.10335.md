@@ -7,6 +7,7 @@ score: 7
 rubric: {A: 2, B: 2, C: 1, D: 1, E: 1}
 axis: [Evaluation]
 status: fit
+gap: evidence-sufficiency-gate
 screened: 2026-11-11
 source: https://arxiv.org/abs/2611.10335
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2611.10335/paper.pdf
@@ -32,3 +33,4 @@ Coverage guarantees not expressible → likely `new-axis.md` (Evaluation extensi
 ## Status log
 - 2026-11-11 screened
 - 2026-11-16 fit: not expressible -> proposals/arxiv-2611.10335/new-axis.md
+- 2026-12-15 gap → [[evidence-sufficiency-gate]]

@@ -1,0 +1,45 @@
+---
+gap: llm-reranker-cascade
+title: "LLM / generative reranker providers and reranker cascades"
+axis: Reranking
+status: open
+papers: 10
+effort: M
+first_seen: 2026-10-30
+updated: 2026-12-15
+tags: [rag-radar, gap, Reranking]
+---
+# Gap: LLM / generative reranker providers and reranker cascades
+
+**Axis:** [[Reranking]] · **Papers:** 10 · **Effort:** M · **Status:** open
+
+## What RAG-NIMBF would need
+- Reranker provider kinds beside `CrossEncoder` in `benchmark/reranker.py`: generative yes/no log-odds scorer (Qwen3-Reranker style, optional PEFT/LoRA adapter, `reranker_prompt_instruct`, `reranker_max_input_tokens`), LLM pointwise (single assessment pass), LLM listwise (with dealing schedule / window config), clause-decomposition judge, generator-trace + scorer listwise
+- `reranker_models` as an ordered list (cascade) with `reranker_stage_budgets` (e.g. `[100, 20]`), optional learned pre-filter (`rerank_prefilter: none | learned-approx`, `prefilter_keep_fraction`)
+- `reranker_scope: post_retrieval | per_round` to rerank inside the multi-hop loop
+- Decision outputs: `reranker_decision_threshold` (keep/discard) and `reranker_answer_trigger` (abstain when max P(yes) is below threshold); `context_token_budget` for assessment
+- Logging of per-query LLM reranker calls / tokens / energy into efficiency tracking
+- Metrics: instruction-following (clause-satisfaction rate), citation-share Spearman (needs engine-citation labels dataset)
+
+## Why not expressible today
+`reference/nimbf-capabilities.md`: `reranker_models` accepts only `huggingface:` sentence-transformers `CrossEncoder` models, one model, "LLM rerankers = new provider". Causal-LM yes/no rerankers loaded as CrossEncoder produce garbage; listwise, cascaded or decision-thresholded reranking has no config key.
+
+## Evidence
+| paper | screened | score | key result (verbatim quote, section) |
+|---|---|---|---|
+| [[2610.38090]] | 2026-10-30 | 8 | "A Qwen3-Reranker-4B fine-tuned with low-rank adapters on teacher labels for other GEO-Bench queries, released as GEO Citation Ranker 4B, reaches 0.542 to 0.549 across three seeds" (Abstract) |
+| [[arxiv-2611.02550]] | 2026-11-04 | 9 | "our 4B variant exceeds the strongest baseline by 3.11 NDCG@10 points on average, and even our 0.6B variant surpasses rerankers with up to 32B parameters." (Abstract) |
+| [[arxiv-2611.03179]] | 2026-11-04 | 8 | "DMReranker reaches a macro WISE of 50.9 over all six InfoSearch dimensions while keeping original-mode nDCG@10 at 82.9." (Abstract) |
+| [[arxiv-2611.10405]] | 2026-11-11 | 9 | "the 0.6B variant reaches 70.96 Avg. to surpass 1B–4B active-parameter baselines, the 4B variant reaches 73.63 Avg. to outperform the 8B teacher (72.68), and the 8B variant achieves a state-of-the-art 74.21 Avg." (Abstract) |
+| [[arxiv-2611.16488]] | 2026-11-13 | 7 | "LAAM achieves 87% of average P@10 achieved by DeepSeek's reranking (0.459 vs. 0.526), while requiring only 3.3% of the per-query energy consumption." (Abstract) |
+| [[arxiv-2611.22392]] | 2026-11-19 | 9 | "In existing schedules such as BlitzRank, dealing reduces repair calls from 59% of queries to 14%, improving latency with no significant change in quality." (Abstract) |
+| [[arxiv-2611.32917]] | 2026-11-25 | 7 | "improves GPT-5.4 Mini's accuracy from 73.9% to 84.7% while reducing search calls from 23 to 14." (Abstract) |
+| [[arxiv-2611.33844]] | 2026-11-26 | 8 | "On NoLiMa 32K with Gemma, inserting these scorers before CrossEncoder or Provence improves answer accuracy by 4.02-9.43 percentage points while accelerating online pruning by 1.57-1.88x relative to the corresponding reranker alone." (Abstract) |
+| [[2611.37839]] | 2026-12-01 | 8 | "The gain comes chiefly from which documents enter the context and tends to be largest under tight budgets." (Abstract) |
+| [[arxiv-2612.00868]] | 2026-12-03 | 7 | "our 4B model outperforms open rerankers and matches or outperforms frontier decision models on tasks such as answer triggering, budget constraints, and decisions across broad retrieval tasks, while ranking at least as well." (Abstract) |
+
+## Effort & dependencies
+Medium (~1 week for a generic generative/LLM provider + cascade list; single provider classes are 3–5 days each). Reuses the existing `Reranker` protocol and `llm_models` plumbing. The learned pre-filter (arXiv:2611.16488) is blocked on a proprietary teacher and unreleased weights. Late-interaction rerankers are tracked in [[late-interaction-retrieval]].
+
+## Status log
+- 2026-12-15 migrated from proposals/*/new-axis.md (10 papers)

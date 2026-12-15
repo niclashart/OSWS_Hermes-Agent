@@ -7,6 +7,7 @@ score: 7
 rubric: {A: 2, B: 2, C: 1, D: 2, E: 1}
 axis: [New-Techniques]
 status: fit
+gap: context-compression-selection
 screened: 2026-12-03
 source: https://arxiv.org/abs/2612.00825
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.00825/paper.pdf
@@ -34,3 +35,4 @@ Not expressible; new-axis material.
 ## Status log
 - 2026-12-03 screened
 - 2026-12-07 fit-check: fit
+- 2026-12-15 gap → [[context-compression-selection]]

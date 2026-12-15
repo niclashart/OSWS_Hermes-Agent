@@ -7,6 +7,7 @@ score: 8
 rubric: {A: 2, B: 2, C: 2, D: 1, E: 1}
 axis: [New-Techniques]
 status: fit
+gap: graph-retrieval
 screened: 2026-11-11
 source: https://arxiv.org/abs/2611.11010
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2611.11010/paper.pdf
@@ -33,3 +34,4 @@ Graph RAG and lifecycle metrics not expressible today → New-Techniques.
 - 2026-11-11 screened
 - 2026-11-16 fit: not expressible -> proposals/arxiv-2611.11010/new-axis.md
 - 2026-11-16 impl-check: NIMBF missing (deletion-invariant + index-cost metrics), Blueprint partial -> impl proposal (both)
+- 2026-12-15 gap → [[graph-retrieval]]

@@ -7,6 +7,7 @@ score: 7
 rubric: {A: 2, B: 2, C: 1, D: 1, E: 1}
 axis: [New-Techniques]
 status: fit
+gap: context-compression-selection
 screened: 2026-11-19
 source: https://arxiv.org/abs/2611.22766
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2611.22766/paper.pdf
@@ -36,3 +37,4 @@ Not expressible today (context compression under token budget is listed as not e
 ## Status log
 - 2026-11-19 screened
 - 2026-11-23 weekly fit: fit
+- 2026-12-15 gap → [[context-compression-selection]]

@@ -7,6 +7,7 @@ score: 8
 rubric: {A: 2, B: 2, C: 1, D: 2, E: 1}
 axis: [New-Techniques]
 status: fit
+gap: hybrid-fusion
 screened: 2026-11-24
 source: https://arxiv.org/abs/2611.29966
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2611.29966/paper.pdf
@@ -32,3 +33,4 @@ Not expressible today: hybrid fusion explicitly listed under "Not expressible"; 
 ## Status log
 - 2026-11-24 screened
 - 2026-11-30 weekly fit: not expressible (new-axis.md)
+- 2026-12-15 gap → [[hybrid-fusion]]

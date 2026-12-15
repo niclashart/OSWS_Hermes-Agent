@@ -7,6 +7,7 @@ score: 8
 rubric: {A: 2, B: 2, C: 1, D: 2, E: 1}
 axis: [Reranking]
 status: fit
+gap: multimodal-retrieval
 screened: 2026-11-28
 source: https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16
 pdf: 
@@ -33,3 +34,4 @@ Text reranking: `huggingface:` CrossEncoder slot. Multimodal/page-image rerankin
 - 2026-11-28 screened (HF model: no PDF, mteb link absent)
 - 2026-11-30 weekly fit: not expressible (new-axis.md)
 - 2026-11-30 impl-check: NIMBF exists, Blueprint missing
+- 2026-12-15 gap → [[multimodal-retrieval]]

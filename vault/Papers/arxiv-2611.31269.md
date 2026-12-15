@@ -7,6 +7,7 @@ score: 7
 rubric: {A: 2, B: 2, C: 1, D: 1, E: 1}
 axis: [Evaluation]
 status: fit
+gap: evaluation-run-protocols
 screened: 2026-11-27
 source: https://arxiv.org/abs/2611.31269
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2611.31269/paper.pdf
@@ -34,3 +35,4 @@ Argues for deterministic reference answers + exact-match-style metrics over LLM 
 ## Status log
 - 2026-11-27 screened
 - 2026-11-30 weekly fit: not expressible (new-axis.md)
+- 2026-12-15 gap → [[evaluation-run-protocols]]

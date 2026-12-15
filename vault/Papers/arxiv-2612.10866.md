@@ -7,6 +7,7 @@ score: 8
 rubric: {A: 2, B: 2, C: 1, D: 2, E: 1}
 axis: [Reranking]
 status: fit
+gap: multimodal-retrieval
 screened: 2026-12-09
 source: https://arxiv.org/abs/2612.10866
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.10866/paper.pdf
@@ -31,3 +32,4 @@ Reranking axis supports only sentence-transformers CrossEncoders; late interacti
 
 ## Status log
 - 2026-12-09 screened
+- 2026-12-15 gap → [[multimodal-retrieval]]

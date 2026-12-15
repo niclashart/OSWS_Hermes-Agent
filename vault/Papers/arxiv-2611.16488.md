@@ -7,6 +7,7 @@ score: 7
 rubric: {A: 2, B: 2, C: 1, D: 1, E: 1}
 axis: [Query-Transformation]
 status: fit
+gap: llm-reranker-cascade
 screened: 2026-11-13
 source: https://arxiv.org/abs/2611.16488
 pdf: 
@@ -32,3 +33,4 @@ See summary.md.
 ## Status log
 - 2026-11-13 screened
 - 2026-11-16 fit: not expressible -> proposals/arxiv-2611.16488/new-axis.md
+- 2026-12-15 gap → [[llm-reranker-cascade]]
