@@ -13,11 +13,12 @@ NOW = "2026-10-31"
 
 
 def model(mid, created="2026-10-20", likes=20, downloads=5000, params=600_000_000,
-          tags=("sentence-transformers", "license:apache-2.0"), license="apache-2.0"):
+          tags=("sentence-transformers", "license:apache-2.0"), license="apache-2.0",
+          library="sentence-transformers"):
     return {
         "id": mid, "createdAt": f"{created}T00:00:00.000Z", "likes": likes, "downloads": downloads,
         "safetensors": {"total": params} if params else None, "tags": list(tags),
-        "library_name": "sentence-transformers", "cardData": {"license": license},
+        "library_name": library, "cardData": {"license": license},
     }
 
 
@@ -25,7 +26,7 @@ def fake_fetch(listing, readme="# Model card\nMTEB retrieval 61.2", mteb=()):
     """Answers the HF listing, README and MTEB-results URLs like the real services."""
     def fetch(url):
         if "huggingface.co/api/models?" in url:
-            tag = "text-ranking" if "text-ranking" in url else "sentence-similarity"
+            tag = next(t for t in ("text-ranking", "feature-extraction", "sentence-similarity") if t in url)
             return json.dumps(listing.get(tag, [])).encode()
         if url.endswith("/README.md"):
             return readme.encode()
@@ -79,3 +80,19 @@ def test_already_seen_models_cost_no_extra_requests():
     items = list(rc.hf_model_items(counting, today=NOW, seen={"hf-acme_embed-small"}))
     assert [i["id"] for i in items] == ["hf-acme_embed-large"]
     assert not any("embed-small" in u for u in calls)
+
+
+def test_embedders_listed_under_feature_extraction_are_collected_but_other_encoders_are_not():
+    # Many new embedders (e.g. google/embeddinggemma-2) are tagged feature-extraction, not
+    # sentence-similarity; that tag also lists audio/music encoders that have no NIMBF slot.
+    listing = {
+        "feature-extraction": [
+            model("acme/st-model"),  # sentence-transformers library
+            model("bigco/Multimodal-Embed-1B", tags=("transformers",), library="transformers"),
+            model("music/audio-tokenizer", tags=("transformers", "audio"), library="transformers"),
+        ]
+    }
+    items = list(rc.hf_model_items(fake_fetch(listing), today=NOW))
+    assert [i["id"] for i in items] == ["hf-acme_st-model", "hf-bigco_Multimodal-Embed-1B"]
+    assert all(i["source"] == "hf-model:embedder" for i in items)
+    assert items[1]["slot"] == "embedding_models: huggingface:bigco/Multimodal-Embed-1B"

@@ -11,13 +11,14 @@ Collectors → Relevance eval → PDF + summary → weekly fit check → config.
 |---|---|
 | `screening.csv` | every screened item with rubric score (audit trail) |
 | `papers/<id>/` | `paper.pdf` + `summary.md` for relevant papers (score >= 7) |
-| `proposals/<id>/` | `config.yaml` with hypothesis, or `new-axis.md` — via branch `proposal/<YYYY-Www>` |
+| `proposals/<id>/` | `config.yaml` with hypothesis — via branch `proposal/<YYYY-Www>` (older `new-axis.md` files are history) |
+| `vault/Gaps/` | gap backlog: one note per missing RAG-NIMBF capability with all papers as evidence, ranked in `Gaps.md` |
 | `implementations/<YYYY-Www>/` | code proposals (new files, diffs, setup, tests) for RAG-NIMBF / Enterprise_RAG_Blueprint — via branch `impl/<YYYY-Www>` |
 | `reports/` | monthly gap reports |
 | `metrics/weekly.csv` | self-evaluation per week: collected, skip rate, relevant rate, acceptance rate, tokens, cost |
 | `vault/` | Obsidian vault (notes only, no PDFs) — open this folder in Obsidian |
 | `reference/` | rubric, RAG-NIMBF capabilities, config template |
-| `scripts/radar-collect.py` | collector (arXiv, Semantic Scholar, GitHub releases, new trending HF embedders/rerankers with MTEB link), Hermes pre-script; logs runs to `state/runs.jsonl` |
+| `scripts/radar-collect.py` | collector (arXiv, Semantic Scholar, new trending HF embedders/rerankers incl. `feature-extraction` embedders, with MTEB link), Hermes pre-script; logs runs to `state/runs.jsonl` |
 | `scripts/radar-metrics.py` | self-evaluation metrics, pre-script of `radar-weekly` |
 | `scripts/radar-impl.py` | candidate selection + repo snapshot (NIMBF `main`, Blueprint all branches), pre-script of `radar-impl` |
 | `skill/rag-radar/` | Hermes skill with the methodology |

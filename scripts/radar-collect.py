@@ -1,7 +1,7 @@
 #!/opt/hermes/.venv/bin/python3
 """RAG Radar collector (Hermes cron pre-script, no LLM).
 
-Pulls the repo, queries arXiv, Semantic Scholar, GitHub releases and new HF embedders/rerankers, dedups against
+Pulls the repo, queries arXiv, Semantic Scholar and new HF embedders/rerankers, dedups against
 state/seen.json and appends new items to state/inbox.jsonl.
 Stdout is injected into the agent prompt; if nothing is pending it prints
 {"wakeAgent": false} so the LLM run is skipped. Every run is logged to state/runs.jsonl.
@@ -29,14 +29,7 @@ ARXIV_QUERY = (
 # Semantic Scholar paper IDs whose new citers we track (RAGAS, ARES).
 S2_SEEDS = {"RAGAS": "arXiv:2309.15217", "ARES": "arXiv:2311.09476"}
 S2_CUTOFF = time.strftime("%Y-%m-%d", time.gmtime(time.time() - 60 * 86400))
-GH_REPOS = [
-    "langchain-ai/langchain",
-    "chroma-core/chroma",
-    "lancedb/lancedb",
-    "explodinggradients/ragas",
-    "UKPLab/sentence-transformers",
-    "ollama/ollama",
-]
+# GitHub releases were dropped in 2026-12: 0 of 35 screened releases reached score >= 7 (avg 0.4).
 
 
 def get(url, timeout=60, retries=3):
@@ -100,29 +93,10 @@ def s2_items():
         time.sleep(3)
 
 
-def github_items():
-    for repo in GH_REPOS:
-        try:
-            rel = json.loads(get(f"https://api.github.com/repos/{repo}/releases?per_page=5"))
-        except Exception as exc:
-            print(f"warn: github {repo}: {exc}", file=sys.stderr)
-            continue
-        for r in rel:
-            if r.get("draft") or r.get("prerelease"):
-                continue
-            yield {
-                "id": f"gh-{repo.replace('/', '_')}-{r['tag_name']}",
-                "source": "github-release",
-                "title": f"{repo} {r['tag_name']}",
-                "abstract": (r.get("body") or "")[:2000],
-                "url": r["html_url"],
-                "published": (r.get("published_at") or "")[:10],
-            }
-
-
 # HF Hub pipeline tags whose new models map to a RAG-NIMBF slot (see reference/nimbf-capabilities.md).
 HF_KINDS = {
     "sentence-similarity": ("embedder", "embedding_models"),
+    "feature-extraction": ("embedder", "embedding_models"),  # filtered by _is_embedder
     "text-ranking": ("reranker", "reranker_models"),
 }
 MTEB_RESULTS = "embeddings-benchmark/results"
@@ -145,6 +119,16 @@ def _keep_model(m, cutoff):
     return not params or params <= HF_MAX_PARAMS
 
 
+def _is_embedder(m):
+    """feature-extraction also lists audio/vision encoders; keep only text embedders."""
+    tags = [t.lower() for t in m.get("tags") or []]
+    return (
+        m.get("library_name") == "sentence-transformers"
+        or "sentence-transformers" in tags
+        or "embed" in m["id"].lower()
+    )
+
+
 def hf_model_items(fetch=get, today=None, seen=()):
     """New trending embedders/rerankers on the HF Hub (leaderboard watch)."""
     today = today or time.strftime("%Y-%m-%d", time.gmtime())
@@ -159,6 +143,8 @@ def hf_model_items(fetch=get, today=None, seen=()):
         )
         for m in json.loads(fetch(url)):
             if f"hf-{m['id'].replace('/', '_')}" in seen or not _keep_model(m, cutoff):
+                continue
+            if tag == "feature-extraction" and not _is_embedder(m):
                 continue
             mid = m["id"]
             params = (m.get("safetensors") or {}).get("total")
@@ -200,7 +186,7 @@ def main():
         return hf_model_items(seen=seen)
 
     new = []
-    for gen in (arxiv_items, s2_items, github_items, hf_items):
+    for gen in (arxiv_items, s2_items, hf_items):
         try:
             for item in gen():
                 if item["id"] in seen:
