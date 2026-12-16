@@ -36,3 +36,6 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[2612.13986]] — Correctness-checked benchmark of CPU MaxSim kernels for ColBERT-style reranking; finds ker... (9)
 - [[arxiv-2612.18476]] — AGLET: anchor-guided tuning stops evidence loss in listwise reranking with deeper candidate pools (8)
 - [[hf-Yuanbao-Search_Yuanbao-Reranker-0.6B]] — Qwen3-based 0.6B reranker, +4.03 avg over Qwen3-Reranker-0.6B on five panels (10)
+- [[arxiv-2612.22833]] — BlitzRank++ + decision models: LLM rerankers beat hosted pointwise rerankers at ~55% API cost (8)
+- [[arxiv-2612.23681]] — Compact fine-tuned MiniLM rankers beat LLM reranking on financial retrieval at zero API cost (7)
+- [[arxiv-2612.25077]] — tQL: 0.6B LM query-likelihood as unsupervised pointwise reranker + RM1/RM3 feedback weighting (7)
