@@ -39,3 +39,5 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.22833]] — BlitzRank++ + decision models: LLM rerankers beat hosted pointwise rerankers at ~55% API cost (8)
 - [[arxiv-2612.23681]] — Compact fine-tuned MiniLM rankers beat LLM reranking on financial retrieval at zero API cost (7)
 - [[arxiv-2612.25077]] — tQL: 0.6B LM query-likelihood as unsupervised pointwise reranker + RM1/RM3 feedback weighting (7)
+- [[hf-Yuanbao-Search_Yuanbao-Reranker-4B]] — 4B Qwen3 reranker, 73.63 avg on 5 panels, beats Qwen3-8B teacher (9)
+- [[arxiv-2612.26959]] — Alambic: 68M-310M medical rerankers distilled from Qwen3-Reranker-4B, CPU, beat 0.6B Qwen3 (9)
