@@ -41,3 +41,6 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.25077]] — tQL: 0.6B LM query-likelihood as unsupervised pointwise reranker + RM1/RM3 feedback weighting (7)
 - [[hf-Yuanbao-Search_Yuanbao-Reranker-4B]] — 4B Qwen3 reranker, 73.63 avg on 5 panels, beats Qwen3-8B teacher (9)
 - [[arxiv-2612.26959]] — Alambic: 68M-310M medical rerankers distilled from Qwen3-Reranker-4B, CPU, beat 0.6B Qwen3 (9)
+- [[arxiv-2612.28510]] — QMMR: redundancy-aware reranking (MMR vs quantum-inspired density matrix), −35.9/−46.5% redundancy (8)
+- [[arxiv-2612.27849]] — AgreRank: sparse-dense consensus anchors for query expansion before reranking, +3.4–5.7% over Dense+CE (9)
+- [[hf-srpone_zoowork-instinct-reranker-4b]] — 4B reranker + calibrated 0.5 keep/abstain threshold, +3.49 avg over Qwen3-Reranker-4B (8)

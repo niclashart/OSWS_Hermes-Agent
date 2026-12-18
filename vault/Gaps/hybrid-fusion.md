@@ -3,10 +3,10 @@ gap: hybrid-fusion
 title: "Hybrid BM25 + dense fusion (RRF) in the internal adapter"
 axis: Retrieval
 status: open
-papers: 5
+papers: 6
 effort: M
 first_seen: 2026-11-19
-updated: 2026-12-15
+updated: 2026-12-18
 tags: [rag-radar, gap, Retrieval]
 ---
 # Gap: Hybrid BM25 + dense fusion (RRF) in the internal adapter
@@ -31,9 +31,11 @@ tags: [rag-radar, gap, Retrieval]
 | [[arxiv-2611.29966]] | 2026-11-24 | 8 | "On QuALITY, hierarchical retrieval significantly beats flat top-$k$ (81.0% vs 70.4%, $p{=}0.0019$) and is statistically indistinguishable from feeding the full article ($p{=}0.74$)." (Abstract) |
 | [[arxiv-2611.33124]] | 2026-11-25 | 7 | "On LongMemEval, it exceeds the strongest compared baseline by 7.20 points." (Abstract) |
 | [[2612.08363]] | 2026-12-10 | 7 | "These similarities can be compared against a chosen threshold, which determines whether the system retrieves the most similar available item or abstains from retrieval, which avoids passing insufficiently relevant information to the agent." (Abstract) |
+| [[arxiv-2612.27849]] | 2026-12-18 | 9 | "AgreRank improves over Dense+CE by 3.4-5.7% and over RRF+CE by 3.7-5.6% with the same retrieval and reranking models … These gains require no additional parameters or training." (Abstract) — needs sparse+dense consensus scoring AND query expansion, beyond a plain RRF fusion value |
 
 ## Effort & dependencies
 Medium (~1 week for BM25 index + RRF fusion in the internal retriever; per-paper estimates range from S for the fusion value alone to L with hierarchy and a new backend). Cheapest concrete win per the 2026-11 gap report; hierarchy, evidence expansion and the UniGraph backend are follow-ups.
 
 ## Status log
 - 2026-12-15 migrated from proposals/*/new-axis.md (5 papers)
+- 2026-12-18 +1 paper: arxiv-2612.27849 (AgreRank, score 9)

@@ -18,3 +18,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.01982]] — Sinhala QA: hybrid > dense > sparse; oracle gap shows retrieval-error ceiling (7)
 - [[2612.08363]] — Similarity notion over structured + unstructured data with an abstain threshold: retrieve ... (7)
 - [[arxiv-2612.26861]] — WebSearchActions: schema.org SearchAction endpoints for federated site search (6, logged below threshold)
+- [[arxiv-2612.27849]] — AgreRank: sparse-dense consensus query expansion + geometric gating, training-free (9)
