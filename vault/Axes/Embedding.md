@@ -22,3 +22,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[hf-dotproductx_breadbowl-embed-v1.3]] — 0.8B slot model, embed+rerank in one pass, 50x faster rerank, Apache-2.0, new provider needed (8)
 - [[hf-FrontiersMind_EmbeddingNandi-150M]] — 146M embedder, 16K context, En+Indic, MTEB avg 71.99 vs granite 50.97, Apache-2.0, slot-ready (8)
 - [[hf-FrontiersMind_EmbeddingNandi-450M]] — 32K-context Indic/Arabic multilingual embedder, MTEB avg 74.22 (8)
+- [[hf-UKPLab_RDR-8B]] — Recursive Dense Retrieval 8B embedder, multi-hop Recall@5 MuSiQue 80.14 vs Qwen3-8B 63.16, Apache-2.0, root-only ST slot-ready (9)

@@ -28,3 +28,5 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[2612.14537]] — Benchmark of citation-grounded claim verification (real but misused sources) comparing sta... (8)
 - [[arxiv-2612.19826]] — RELEVER: relation-evidence retrieval benchmark, 1,100 queries / 1.08M paragraphs, ColBERTv2 P@R 0.245 (8)
 - [[arxiv-2612.25729]] — TR-FinReg: Turkish financial legislation retrieval benchmark, general rankings don't transfer (7)
+- [[arxiv-2612.23599]] — DocsQA: 467 GitHub questions / 4,860 doc pages, answer-coverage (WAC) + token use decouple from page recovery (8)
+- [[arxiv-2612.04967]] — PantryBenchGen: axis-constrained benchmark generation from order histories, Vendi diversity + abstention scoring (7)
