@@ -21,7 +21,9 @@ OUT = os.path.join(REPO, "metrics", "weekly.csv")
 JOBS = os.path.join(HERMES, "cron", "jobs.json")
 USAGE = os.path.join(HERMES, "cron", "usage_audit.jsonl")
 PRICES = os.path.join(HERMES, "models_dev_cache.json")
-PROVIDER = os.environ.get("RADAR_PROVIDER", "zai")
+# Claude Code subscription provider logs CLI aliases; map them to models.dev ids for list prices.
+ALIASES = {"sonnet": "claude-sonnet-5-5", "opus": "claude-opus-5-5", "haiku": "claude-haiku-5-5",
+           "fable": "claude-fable-5-2"}
 
 FIELDS = [
     "week", "from", "to", "collector_runs", "skipped_runs", "skip_rate", "collected",
@@ -96,13 +98,23 @@ def proposal_stats(week):
     return len(this_week), len(proposed), len(accepted)
 
 
+def model_price(prices, model):
+    """List price per 1M tokens of *model*, searched across all providers (weeks can mix models)."""
+    model = ALIASES.get(model, model)
+    for provider in prices.values():
+        cost = (provider.get("models") or {}).get(model, {}).get("cost") if model else None
+        if cost:
+            return cost
+    return None
+
+
 def llm_stats(start, end):
     jobs = json.load(open(JOBS))["jobs"]
     radar = {j["id"] for j in jobs if j["name"].startswith("radar-")}
     try:
-        cost = json.load(open(PRICES))[PROVIDER]["models"]
-    except (OSError, KeyError, ValueError):
-        cost = {}
+        prices = json.load(open(PRICES))
+    except (OSError, ValueError):
+        prices = {}
     runs = prompt = completion = 0
     usd = 0.0
     priced = True
@@ -113,7 +125,7 @@ def llm_stats(start, end):
         runs += 1
         prompt += u["prompt_tokens"]
         completion += u["completion_tokens"]
-        price = cost.get(u.get("model") or "", {}).get("cost")
+        price = model_price(prices, u.get("model") or "")
         if price:
             # List price per 1M tokens; cached input is billed lower, so this is an upper bound.
             usd += (u["prompt_tokens"] * price["input"] + u["completion_tokens"] * price["output"]) / 1e6
