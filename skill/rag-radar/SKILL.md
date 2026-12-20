@@ -14,7 +14,7 @@ Working directory: `/opt/data/osws` (git repo `niclashart/OSWS_Hermes-Agent`).
 Read `AGENTS.md` there first; its hard rules override everything below.
 References (read before scoring / proposing):
 - `reference/rubric.md` — scoring rubric, threshold 7/10
-- `reference/nimbf-capabilities.md` — what RAG-NIMBF can express (axes, YAML keys, values)
+- `reference/nimbf-capabilities.md` — what RAG-NIMBF can express (axes, YAML keys, values); generated from RAG-NIMBF code by `scripts/capability_summary.py` (commit stamp on line 3), never edit by hand
 - `reference/full-grid-example.yaml` — real RAG-NIMBF config schema
 - `reference/proposal-template.yaml` — template for proposals
 - `vault/Templates/paper-note.md` — template for vault notes

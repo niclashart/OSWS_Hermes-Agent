@@ -12,7 +12,7 @@ Gap backlog (one note per missing RAG-NIMBF capability), maintained by radar-wee
 | [[conversational-memory]] | New-Techniques | 7 | L | open | 2026-12-15 |
 | [[evaluation-run-protocols]] | Evaluation | 6 | M | open | 2026-12-15 |
 | [[query-decomposition]] | Query-Transformation | 6 | M | open | 2026-12-15 |
-| [[hybrid-fusion]] | Retrieval | 6 | M | open | 2026-12-18 |
+| [[hybrid-fusion]] | Retrieval | 6 | M | open | 2026-12-20 |
 | [[evidence-sufficiency-gate]] | New-Techniques | 4 | M | open | 2026-12-15 |
 | [[late-interaction-retrieval]] | Retrieval | 4 | L | open | 2026-12-15 |
 | [[multimodal-retrieval]] | New-Techniques | 4 | L | open | 2026-12-15 |

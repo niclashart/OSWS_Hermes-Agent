@@ -6,7 +6,7 @@ status: open
 papers: 6
 effort: M
 first_seen: 2026-11-19
-updated: 2026-12-18
+updated: 2026-12-20
 tags: [rag-radar, gap, Retrieval]
 ---
 # Gap: Hybrid BM25 + dense fusion (RRF) in the internal adapter
@@ -14,14 +14,15 @@ tags: [rag-radar, gap, Retrieval]
 **Axis:** [[Retrieval]] · **Papers:** 5 · **Effort:** M · **Status:** open
 
 ## What RAG-NIMBF would need
-- `retrieval_strategy: hybrid` in the internal adapter: BM25 index alongside the vector store, fusion by RRF or `retrieval_hybrid_alpha` weighting (honour keyword/vector weights in `internal`, not only in managed adapters)
+- ~~`retrieval_strategy: hybrid` in the internal adapter: BM25 index alongside the vector store, fusion by RRF or `retrieval_hybrid_alpha` weighting~~ — shipped: `retrieval_strategy: hybrid` (BM25 + dense, weighted RRF k=60, `retrieval_hybrid_alpha`) is expressible in `internal`
 - Hybrid metadata + text scoring with an abstain threshold that suppresses retrieval when no candidate passes
 - Hierarchical, structure-aware retrieval: `retrieval_hierarchy: none | structure`, `retrieval_stage1_top_k` (section/chapter selection), `retrieval_token_budget` (span expansion), markdown-structure-aware index
 - Evidence-expansion round: LLM judges sufficiency and formulates lexical follow-up cues (`retrieval_use_evidence_expansion`)
 - Optional unified dense–sparse graph index as a `vector_db_backend` value with dynamic updates
 
 ## Why not expressible today
-`reference/nimbf-capabilities.md`: hybrid keyword + vector weighting is "only honoured by managed adapters (`ragflow`, `optimaiserag`), not by `internal`", and hybrid BM25 + dense fusion (RRF) in the internal adapter is on the not-expressible list.
+Plain BM25 + dense RRF fusion is now expressible (`retrieval_strategy: hybrid`, see `reference/nimbf-capabilities.md`); papers that only need that fusion value get a proposal, not a gap entry.
+Still missing: metadata + text scoring with an abstain threshold, hierarchical retrieval, the evidence-expansion round, consensus scoring with query expansion (AgreRank) and a unified dense–sparse graph backend.
 
 ## Evidence
 | paper | screened | score | key result (verbatim quote, section) |
@@ -38,4 +39,5 @@ Medium (~1 week for BM25 index + RRF fusion in the internal retriever; per-paper
 
 ## Status log
 - 2026-12-15 migrated from proposals/*/new-axis.md (5 papers)
+- 2026-12-20 core fusion shipped in RAG-NIMBF (`retrieval_strategy: hybrid`); capability reference regenerated from code; gap stays open for the follow-ups
 - 2026-12-18 +1 paper: arxiv-2612.27849 (AgreRank, score 9)
