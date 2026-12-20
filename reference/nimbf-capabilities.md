@@ -1,6 +1,6 @@
 # RAG-NIMBF capabilities
 
-Generated from RAG-NIMBF issue-136-radar-eval-protocol@da329778 on 2026-12-20 by `scripts/capability_summary.py`.
+Generated from RAG-NIMBF issue-136-radar-eval-protocol@635d904c on 2026-12-20 by `scripts/capability_summary.py`.
 Do not edit by hand: regenerate after pulling RAG-NIMBF.
 
 ## How an experiment manifest works
