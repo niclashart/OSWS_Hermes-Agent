@@ -1,6 +1,6 @@
 ---
 gap: hybrid-fusion
-title: "Hybrid BM25 + dense fusion (RRF) in the internal adapter"
+title: "Hybrid retrieval beyond BM25 + dense RRF: metadata scoring, hierarchy, evidence expansion"
 axis: Retrieval
 status: open
 papers: 6
@@ -9,7 +9,7 @@ first_seen: 2026-11-19
 updated: 2026-12-20
 tags: [rag-radar, gap, Retrieval]
 ---
-# Gap: Hybrid BM25 + dense fusion (RRF) in the internal adapter
+# Gap: Hybrid retrieval beyond BM25 + dense RRF: metadata scoring, hierarchy, evidence expansion
 
 **Axis:** [[Retrieval]] · **Papers:** 5 · **Effort:** M · **Status:** open
 

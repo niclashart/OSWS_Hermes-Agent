@@ -1,6 +1,6 @@
 # RAG-NIMBF capabilities
 
-Generated from RAG-NIMBF issue-136-radar-eval-protocol@635d904c on 2026-12-20 by `scripts/capability_summary.py`.
+Generated from RAG-NIMBF issue-136-radar-eval-protocol@18de018b on 2026-12-20 by `scripts/capability_summary.py`.
 Do not edit by hand: regenerate after pulling RAG-NIMBF.
 
 ## How an experiment manifest works
@@ -31,6 +31,32 @@ capabilities are tracked as gap notes (`vault/Gaps/`), not in this file.
 | Document-Parsing | parser adapters `http` or a plugin; `benchmark_stage: parsing` | `parser_adapter`, `parser_version`, `parser_adapter_modules`, `parser_http_endpoint_url`, `parser_http_model`, `parser_http_prompt`, `parser_http_timeout_seconds`, `parser_http_headers`, `parser_plugin_module`, `parser_plugin_attribute`, `corpus_parser` |
 | Evaluation | RAGAS, custom and gold-label metrics (see [Metrics](#metrics)), MLflow scorers | `eval_critic_ollama_base_url`, `eval_critic_ollama_api_key`, `eval_critic_openai_compat_base_url`, `eval_critic_openai_compat_api_key`, `eval_critic_max_tokens`, `eval_critic_llm`, `eval_critic_embedding`, `custom_metrics_bert_model`, `eval_critic_thinking_control`, `eval_critic_temperature`, `eval_critic_max_workers`, `eval_critic_max_retries`, `ragas_enabled`, `ragas_metrics`, `custom_metrics_enabled`, `mlflow_scorers`, `mlflow_code_scorers` |
 | Efficiency | LLM load test, latency, token cost | `llm_performance_enabled`, `llm_performance_call_counts`, `llm_performance_warmup`, `llm_performance_timeout_seconds`, `llm_performance_source` |
+
+## Not expressible today
+
+Open gap notes of the RAG Research Radar (read from `vault/Gaps/` when this file was
+generated). Papers that need one of these get evidence in the gap note, not a proposal.
+
+| Gap | Axis | Papers | Note |
+|---|---|---|---|
+| Context compression / selection under a token budget | New-Techniques | 14 | `vault/Gaps/context-compression-selection.md` |
+| Conversational / agent memory lifecycle and multi-turn retrieval | New-Techniques | 7 | `vault/Gaps/conversational-memory.md` |
+| Evaluation run protocols: multi-run, judge reliability, dialogue simulation, diagnostics | Evaluation | 6 | `vault/Gaps/evaluation-run-protocols.md` |
+| Evidence-sufficiency gates, stopping criteria and calibrated evidence sets | New-Techniques | 4 | `vault/Gaps/evidence-sufficiency-gate.md` |
+| Graph / knowledge-graph retrieval | Retrieval | 13 | `vault/Gaps/graph-retrieval.md` |
+| Grounding, hallucination, attribution and abstention metrics | Evaluation | 9 | `vault/Gaps/grounding-abstention-metrics.md` |
+| Hybrid retrieval beyond BM25 + dense RRF: metadata scoring, hierarchy, evidence expansion | Retrieval | 6 | `vault/Gaps/hybrid-fusion.md` |
+| Index-update / revision-churn evaluation | Chunking | 2 | `vault/Gaps/index-update-evaluation.md` |
+| Learned / LLM-assisted ingestion: contextual prefixes, supervised chunking, compiled corpora | Chunking | 3 | `vault/Gaps/ingestion-llm-enrichment.md` |
+| Late-interaction / multi-vector retrieval and reranking (ColBERT, MaxSim) | Retrieval | 4 | `vault/Gaps/late-interaction-retrieval.md` |
+| LLM / generative reranker providers and reranker cascades | Reranking | 10 | `vault/Gaps/llm-reranker-cascade.md` |
+| Unclustered single-paper gaps (corpus consistency task, stratified / domain dataset adapters) | New-Techniques | 3 | `vault/Gaps/misc-unclustered.md` |
+| Multimodal (image / visual-document) retrieval, reranking and evaluation | New-Techniques | 4 | `vault/Gaps/multimodal-retrieval.md` |
+| Query decomposition, planning and expansion beyond HyDE / multi-hop follow-ups | Query-Transformation | 6 | `vault/Gaps/query-decomposition.md` |
+| Per-query routing among retrievers, workflows and corpora | New-Techniques | 4 | `vault/Gaps/query-routing.md` |
+| Robustness axis: corpus poisoning / injection attacks and guardrail defenses | New-Techniques | 8 | `vault/Gaps/robustness-poisoning.md` |
+| Fine-tuned / adapter-based generators and trained retrievers | Generator | 3 | `vault/Gaps/trained-model-adapters.md` |
+| Pluggable ANN index / quantization and additional vector-store backends | Vector-Store | 2 | `vault/Gaps/vector-index-backends.md` |
 
 ## Metrics
 
