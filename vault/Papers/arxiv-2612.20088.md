@@ -6,7 +6,8 @@ year: 2026
 score: 7
 rubric: {A: 2, B: 2, C: 1, D: 2, E: 0}
 axis: [New-Techniques]
-status: screened
+status: fit
+gap: conversational-memory
 screened: 2026-12-15
 source: https://arxiv.org/abs/2612.20088
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.20088/paper.pdf
@@ -31,3 +32,5 @@ Not expressible today: neither embedding-model nor CrossEncoder slots fit a KV-s
 
 ## Status log
 - 2026-12-15 screened
+
+- 2026-12-21 fit → [[conversational-memory]]

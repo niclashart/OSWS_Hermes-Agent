@@ -6,7 +6,7 @@ year: 2026
 score: 10
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 2}
 axis: [Reranking]
-status: screened
+status: proposed
 screened: 2026-12-15
 source: https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B
 summary: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/hf-Yuanbao-Search_Yuanbao-Reranker-0.6B/summary.md
@@ -31,3 +31,5 @@ Ready-to-use axis value: `reranker_models: huggingface:Yuanbao-Search/Yuanbao-Re
 
 ## Status log
 - 2026-12-15 screened
+
+- 2026-12-21 proposed → proposals/hf-Yuanbao-Search_Yuanbao-Reranker-0.6B/config.yaml

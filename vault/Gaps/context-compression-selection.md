@@ -3,15 +3,15 @@ gap: context-compression-selection
 title: "Context compression / selection under a token budget"
 axis: New-Techniques
 status: open
-papers: 14
+papers: 17
 effort: M
 first_seen: 2026-10-28
-updated: 2026-12-15
+updated: 2026-12-21
 tags: [rag-radar, gap, New-Techniques]
 ---
 # Gap: Context compression / selection under a token budget
 
-**Axis:** [[New-Techniques]] · **Papers:** 14 · **Effort:** M · **Status:** open
+**Axis:** [[New-Techniques]] · **Papers:** 17 · **Effort:** M · **Status:** open
 
 ## What RAG-NIMBF would need
 - Pipeline stage between reranking and prompt assembly with a `Compressor` / `ContextSelector` protocol (`compress(query, documents, budget) -> documents`), e.g. `benchmark/context_compression.py`
@@ -40,9 +40,15 @@ Context compression / selection under a token budget is on the not-expressible l
 | [[arxiv-2612.12984]] | 2026-12-09 | 8 | "With either generator the answer written from claims is preferred, by a similar margin, but claims do not make up for the weaker generator: GPT-5.6 Terra on documents beats Gemma 4 31B on claims on 116 of 119 narratives." (Abstract) |
 | [[2612.14279]] | 2026-12-10 | 8 | "AtFree is empirically feasible under a 95% score-retention criterion relative to Full Prompt in all 17 backbone--dataset pairs and records the largest observed end-to-end time-to-first-token (TTFT) speedup in 15." (Abstract) |
 | [[2612.14415]] | 2026-12-10 | 8 | "On five structured-evidence QA tasks with two decoders and exact 128/256/512-token caps, ProofKV is the best compact method in every cell: +13.32 F1 over same-scorer independent ranking and +19.33 over LLMLingua-2 at identical token counts" (Abstract) |
+| [[arxiv-2612.28510]] | 2026-12-18 | 8 | "all redundancy-aware strategies reduce semantic redundancy … by up to 35.9% in the extractive setting and up to 46.5% in the abstractive one, at the cost of a moderate drop in BERTScore. (Abstract)" |
+| [[arxiv-2612.18709]] | 2026-12-14 | 9 | "R3Trace improves over the strongest baselines by an average relative gain of 20% in answer accuracy, 12% in evidence F1, and 28% in evidence recall, all while remaining inspectable (Abstract)" |
+| [[arxiv-2612.20687]] | 2026-12-15 | 7 | "Across three Qwen3.5 model sizes, MSFC scores higher on both metrics than Zero-Memory, Static-Memory, Dense-Select, Sparse-Select (BM25), and the two cluster-based baselines. (Abstract)" |
 
 ## Effort & dependencies
 Medium (~3–5 days for the protocol + one extractive adapter and token logging; evidence-annotation metrics ~1–2 weeks). Text-in/text-out compressors fit the protocol directly; soft, optical, latent-stitching and KV-cache variants need generator-provider changes (L) and are only worth it with open weights. Overlaps with token-budget needs in [[llm-reranker-cascade]] (assessment) and [[conversational-memory]].
 
 ## Status log
 - 2026-12-15 migrated from proposals/*/new-axis.md (14 papers)
+- 2026-12-21 added [[arxiv-2612.28510]]
+- 2026-12-21 added [[arxiv-2612.18709]]
+- 2026-12-21 added [[arxiv-2612.20687]]

@@ -6,7 +6,8 @@ year: 2026
 score: 7
 rubric: {A: 2, B: 2, C: 1, D: 2, E: 1}
 axis: [Reranking, Query-Transformation]
-status: screened
+status: fit
+gap: llm-reranker-cascade
 screened: 2026-12-16
 source: https://arxiv.org/abs/2612.25077
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.25077/paper.pdf
@@ -31,3 +32,5 @@ Not expressible: LLM log-prob reranking (new provider) and pseudo-relevance feed
 
 ## Status log
 - 2026-12-16 screened
+
+- 2026-12-21 fit → [[llm-reranker-cascade]]

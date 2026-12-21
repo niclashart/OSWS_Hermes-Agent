@@ -6,7 +6,8 @@ year: 2026
 score: 7
 rubric: {A: 1, B: 2, C: 1, D: 2, E: 1}
 axis: [New-Techniques]
-status: screened
+status: fit
+gap: context-compression-selection
 screened: 2026-12-15
 source: https://arxiv.org/abs/2612.20687
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.20687/paper.pdf
@@ -31,3 +32,5 @@ Marginal: retrieve-then-rerank pattern exists (Reranking axis), but NIMBF rerank
 
 ## Status log
 - 2026-12-15 screened
+
+- 2026-12-21 fit → [[context-compression-selection]]

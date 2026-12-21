@@ -3,15 +3,15 @@ gap: llm-reranker-cascade
 title: "LLM / generative reranker providers and reranker cascades"
 axis: Reranking
 status: open
-papers: 10
+papers: 15
 effort: M
 first_seen: 2026-10-30
-updated: 2026-12-15
+updated: 2026-12-21
 tags: [rag-radar, gap, Reranking]
 ---
 # Gap: LLM / generative reranker providers and reranker cascades
 
-**Axis:** [[Reranking]] · **Papers:** 10 · **Effort:** M · **Status:** open
+**Axis:** [[Reranking]] · **Papers:** 15 · **Effort:** M · **Status:** open
 
 ## What RAG-NIMBF would need
 - Reranker provider kinds beside `CrossEncoder` in `benchmark/reranker.py`: generative yes/no log-odds scorer (Qwen3-Reranker style, optional PEFT/LoRA adapter, `reranker_prompt_instruct`, `reranker_max_input_tokens`), LLM pointwise (single assessment pass), LLM listwise (with dealing schedule / window config), clause-decomposition judge, generator-trace + scorer listwise
@@ -37,9 +37,19 @@ tags: [rag-radar, gap, Reranking]
 | [[arxiv-2611.33844]] | 2026-11-26 | 8 | "On NoLiMa 32K with Gemma, inserting these scorers before CrossEncoder or Provence improves answer accuracy by 4.02-9.43 percentage points while accelerating online pruning by 1.57-1.88x relative to the corresponding reranker alone." (Abstract) |
 | [[2611.37839]] | 2026-12-01 | 8 | "The gain comes chiefly from which documents enter the context and tends to be largest under tight budgets." (Abstract) |
 | [[arxiv-2612.00868]] | 2026-12-03 | 7 | "our 4B model outperforms open rerankers and matches or outperforms frontier decision models on tasks such as answer triggering, budget constraints, and decisions across broad retrieval tasks, while ranking at least as well." (Abstract) |
+| [[arxiv-2612.18476]] | 2026-12-14 | 8 | "Across diverse generative listwise rerankers spanning 4B and 7B models, AGLET delivers consistent ranking improvements across all evaluated models (Abstract)" |
+| [[arxiv-2612.22833]] | 2026-12-16 | 8 | "the cheapest tested decision model, pplx-decider, exceeds Cohere Rerank 5 Pro and Voyage rerank-3 … by 1.8 and 0.6 points in four-benchmark average nDCG@10, respectively, at only 59% and 52% of their API cost (Abstract)" |
+| [[arxiv-2612.23681]] | 2026-12-16 | 7 | "our three-model MiniLM pipeline placed second among 50 teams (0.723 nDCG@5), above PRISM (0.712), with deterministic rankings and without its $0.146 per-query API cost (Abstract)" |
+| [[arxiv-2612.25077]] | 2026-12-16 | 7 | "tQL substantially improves the estimation of relevance-based LMs … boosting average nDCG@10 across all four combinations of first-stage retriever (BM25 or QL) and relevance model (RM1 or RM3). (Sec. 1)" |
+| [[hf-srpone_zoowork-instinct-reranker-4b]] | 2026-12-18 | 8 | "Set F1 67.2 vs 55.0 and abstention 75.3 vs 65.1 for Qwen3-Reranker-4B. (Model card)" |
 
 ## Effort & dependencies
 Medium (~1 week for a generic generative/LLM provider + cascade list; single provider classes are 3–5 days each). Reuses the existing `Reranker` protocol and `llm_models` plumbing. The learned pre-filter (arXiv:2611.16488) is blocked on a proprietary teacher and unreleased weights. Late-interaction rerankers are tracked in [[late-interaction-retrieval]].
 
 ## Status log
 - 2026-12-15 migrated from proposals/*/new-axis.md (10 papers)
+- 2026-12-21 added [[arxiv-2612.18476]]
+- 2026-12-21 added [[arxiv-2612.22833]]
+- 2026-12-21 added [[arxiv-2612.23681]]
+- 2026-12-21 added [[arxiv-2612.25077]]
+- 2026-12-21 added [[hf-srpone_zoowork-instinct-reranker-4b]]

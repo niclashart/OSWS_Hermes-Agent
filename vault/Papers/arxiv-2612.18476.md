@@ -6,7 +6,8 @@ year: 2026
 score: 8
 rubric: {A: 2, B: 2, C: 1, D: 1, E: 1}
 axis: [Reranking, New-Techniques]
-status: screened
+status: fit
+gap: llm-reranker-cascade
 screened: 2026-12-14
 source: https://arxiv.org/abs/2612.18476
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.18476/paper.pdf
@@ -32,3 +33,5 @@ Not expressible today: needs an LLM-listwise reranker provider + reranker candid
 ## Status log
 - 2026-12-14 screened
 - 2026-12-14 impl-check: NIMBF partial, Blueprint not-applicable
+
+- 2026-12-21 fit → [[llm-reranker-cascade]]

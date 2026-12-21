@@ -6,7 +6,8 @@ year: 2026
 score: 8
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 2}
 axis: [Datasets, Evaluation]
-status: screened
+status: fit
+gap: misc-unclustered
 screened: 2026-12-15
 source: https://arxiv.org/abs/2612.19826
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.19826/paper.pdf
@@ -31,3 +32,5 @@ Datasets axis value: `dataset.name: jsonl-shared` + `corpus_path` to the paragra
 
 ## Status log
 - 2026-12-15 screened
+
+- 2026-12-21 fit → [[misc-unclustered]]

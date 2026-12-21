@@ -3,15 +3,15 @@ gap: evaluation-run-protocols
 title: "Evaluation run protocols: multi-run, judge reliability, dialogue simulation, diagnostics"
 axis: Evaluation
 status: open
-papers: 6
+papers: 7
 effort: M
 first_seen: 2026-11-04
-updated: 2026-12-15
+updated: 2026-12-21
 tags: [rag-radar, gap, Evaluation]
 ---
 # Gap: Evaluation run protocols: multi-run, judge reliability, dialogue simulation, diagnostics
 
-**Axis:** [[Evaluation]] · **Papers:** 6 · **Effort:** M · **Status:** open
+**Axis:** [[Evaluation]] · **Papers:** 7 · **Effort:** M · **Status:** open
 
 ## What RAG-NIMBF would need
 - `benchmark_runs: <n>` (seed / temperature variation) with `run_aggregation: mean | any_run | every_run` over existing metrics
@@ -32,9 +32,11 @@ RAG-NIMBF executes each configuration once over a static question set and report
 | [[arxiv-2611.30335]] | 2026-11-25 | 8 | "the Conversation Cacher substantially reduces token consumption, demonstrating its potential to make dynamic evaluation more cost-efficient." (Abstract) |
 | [[arxiv-2611.31266]] | 2026-11-27 | 7 | "the retrieval hit rate is 69.4% when the correct page is found in at least one run, but 50.9% when it must be found in all ten." (Abstract) |
 | [[arxiv-2611.31269]] | 2026-11-27 | 7 | "Withholding the reference causes evaluation fidelity to collapse: frontier agreement drops to κ = 0.557 ± 0.022, and providing retrieved literature passages yields virtually no improvement (κ = 0.576 ± 0.024)." (Abstract) |
+| [[arxiv-2612.19492]] | 2026-12-16 | 8 | "the RAGLynx evaluator achieves 90.7% correctness compared to 66.3% for RAGChecker and 46.0% for RAGAS, with the largest gains on multiple-choice and unanswerable queries (Abstract)" |
 
 ## Effort & dependencies
 Medium overall; the pieces are independent: multi-run ~2–3 days (S), judge agreement ~3–4 days, fault localization ~3–5 days, simulation adapter ~1 week, forecaster ~1 week (value grows with grid size), trajectory audit L. Multi-run is the highest value-per-effort item (2026-11 gap report).
 
 ## Status log
 - 2026-12-15 migrated from proposals/*/new-axis.md (6 papers)
+- 2026-12-21 added [[arxiv-2612.19492]]

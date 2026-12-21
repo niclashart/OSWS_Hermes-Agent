@@ -6,7 +6,8 @@ year: 2026
 score: 8
 rubric: {A: 2, B: 2, C: 2, D: 1, E: 1}
 axis: [New-Techniques]
-status: screened
+status: fit
+gap: multimodal-retrieval
 screened: 2026-12-16
 source: https://arxiv.org/abs/2612.21852
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.21852/paper.pdf
@@ -31,3 +32,5 @@ New technique: agentic retrieve/read/reason planning with lookahead; gap candida
 
 ## Status log
 - 2026-12-16 screened
+
+- 2026-12-21 fit → [[multimodal-retrieval]]

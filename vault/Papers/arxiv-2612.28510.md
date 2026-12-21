@@ -6,7 +6,8 @@ year: 2026
 score: 8
 rubric: {A: 2, B: 2, C: 1, D: 2, E: 1}
 axis: [Reranking]
-status: screened
+status: fit
+gap: context-compression-selection
 screened: 2026-12-18
 source: https://arxiv.org/abs/2612.28510
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.28510/paper.pdf
@@ -31,3 +32,5 @@ MMR already an axis value; missing: semantic-redundancy evaluation metric → ga
 
 ## Status log
 - 2026-12-18 screened
+
+- 2026-12-21 fit → [[context-compression-selection]]

@@ -6,7 +6,8 @@ year: 2026
 score: 7
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 2}
 axis: [Reranking]
-status: screened
+status: fit
+gap: llm-reranker-cascade
 screened: 2026-12-16
 source: https://arxiv.org/abs/2612.23681
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.23681/paper.pdf
@@ -31,3 +32,5 @@ Supports compact cross-encoders as strong `reranker_models` baseline values; cos
 
 ## Status log
 - 2026-12-16 screened
+
+- 2026-12-21 fit → [[llm-reranker-cascade]]

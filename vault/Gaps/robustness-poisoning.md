@@ -3,15 +3,15 @@ gap: robustness-poisoning
 title: "Robustness axis: corpus poisoning / injection attacks and guardrail defenses"
 axis: New-Techniques
 status: open
-papers: 8
+papers: 9
 effort: M
 first_seen: 2026-11-05
-updated: 2026-12-15
+updated: 2026-12-21
 tags: [rag-radar, gap, New-Techniques]
 ---
 # Gap: Robustness axis: corpus poisoning / injection attacks and guardrail defenses
 
-**Axis:** [[New-Techniques]] · **Papers:** 8 · **Effort:** M · **Status:** open
+**Axis:** [[New-Techniques]] · **Papers:** 9 · **Effort:** M · **Status:** open
 
 ## What RAG-NIMBF would need
 - Corpus perturbation before indexing: `corpus_poisoning` / `corpus_attack: none | synonym_substitution | <strategy>` (seed, attack rate), probe-string injection, mixed poisoning, black-box injection into a parallel poisoned store, conflicting-knowledge corpora
@@ -34,9 +34,11 @@ RAG-NIMBF benchmarks clean corpora only: no dataset option perturbs the corpus, 
 | [[arxiv-2611.41367]] | 2026-12-03 | 8 | "the ingestion-time judge reaches an F1 of 81.2% on FEVER and 95.0% on SICK sentence pairs" (Abstract) |
 | [[2612.14246]] | 2026-12-10 | 8 | "BadCarrier elicits a harmless marker from GPT-4o-mini in 52.1-92.9% of answers" (Abstract) |
 | [[2612.15364]] | 2026-12-10 | 8 | "DP-RAG achieves a 91.5% mean Attack Success Rate(ASR), 100% top-k retrieval penetration, an average poison retrieval rank of 1.4, and a +202 Elo rating displacement toward compromised outputs." (Abstract) |
+| [[arxiv-2612.19806]] | 2026-12-15 | 8 | "Across Mintaka and PopQA, this context raises distractor adoption before any direct contradiction is introduced, and the effect persists across every tested model and language. (Abstract)" |
 
 ## Effort & dependencies
 Medium (~1 week for attack plugin + filter hook + ASR metric; the full ShieldRAG chain is M–L). Several papers share the poisoned-corpus option, so build it once as a dataset-adapter transform.
 
 ## Status log
 - 2026-12-15 migrated from proposals/*/new-axis.md (8 papers)
+- 2026-12-21 added [[arxiv-2612.19806]]

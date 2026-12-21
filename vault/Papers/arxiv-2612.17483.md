@@ -6,7 +6,8 @@ year: 2026
 score: 10
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 2}
 axis: [Chunking]
-status: screened
+status: fit
+gap: statistical-chunk-boundaries
 screened: 2026-12-14
 source: https://arxiv.org/abs/2612.17483
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.17483/paper.pdf
@@ -33,3 +34,5 @@ Benchmark against `recursive`/`token`/existing `semantic` (percentile) chunking;
 ## Status log
 - 2026-12-14 screened
 - 2026-12-14 impl-check: NIMBF missing, Blueprint missing
+
+- 2026-12-21 fit → [[statistical-chunk-boundaries]]

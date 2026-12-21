@@ -6,7 +6,8 @@ year: 2026
 score: 9
 rubric: {A: 2, B: 2, C: 1, D: 2, E: 2}
 axis: [Evaluation]
-status: screened
+status: fit
+gap: query-decomposition
 screened: 2026-12-16
 source: https://arxiv.org/abs/2612.23682
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.23682/paper.pdf
@@ -31,3 +32,5 @@ Motivates answer-in-context custom metric beyond RAGAS faithfulness; fusion miti
 
 ## Status log
 - 2026-12-16 screened
+
+- 2026-12-21 fit → [[query-decomposition]]

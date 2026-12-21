@@ -5,7 +5,8 @@ year: 2026
 score: 7
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 1}
 axis: [Datasets]
-status: screened
+status: fit
+gap: conversational-memory
 screened: 2026-12-19
 source: https://arxiv.org/abs/2612.04967
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.04967/paper.pdf
@@ -32,3 +33,5 @@ Methodology transfer: axis-constrained benchmark question generation + diversity
 
 ## Status log
 - 2026-12-19 screened
+
+- 2026-12-21 fit → [[conversational-memory]]

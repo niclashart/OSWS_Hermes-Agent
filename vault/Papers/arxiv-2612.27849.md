@@ -6,7 +6,8 @@ year: 2026
 score: 9
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 1}
 axis: [Retrieval]
-status: screened
+status: fit
+gap: hybrid-fusion
 screened: 2026-12-18
 source: https://arxiv.org/abs/2612.27849
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.27849/paper.pdf
@@ -31,3 +32,5 @@ Gap `hybrid-fusion`: sparse+dense joint candidate scoring and expansion are miss
 
 ## Status log
 - 2026-12-18 screened
+
+- 2026-12-21 fit → [[hybrid-fusion]]

@@ -6,7 +6,8 @@ year: 2026
 score: 9
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 1}
 axis: [New-Techniques, Evaluation]
-status: screened
+status: fit
+gap: context-compression-selection
 screened: 2026-12-14
 source: https://arxiv.org/abs/2612.18709
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.18709/paper.pdf
@@ -33,3 +34,5 @@ Needs new RAG-System adapter value (hierarchical summarization chain) + evidence
 ## Status log
 - 2026-12-14 screened
 - 2026-12-14 impl-check: NIMBF partial, Blueprint missing
+
+- 2026-12-21 fit → [[context-compression-selection]]

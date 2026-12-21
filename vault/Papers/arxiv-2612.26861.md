@@ -6,7 +6,7 @@ year: 2026
 score: 6
 rubric: {A: 1, B: 1, C: 2, D: 2, E: 0}
 axis: [Retrieval]
-status: screened
+status: rejected
 screened: 2026-12-17
 source: https://arxiv.org/abs/2612.26861
 summary: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.26861/summary.md
@@ -31,3 +31,5 @@ Not expressible today — would be a gap-backlog candidate (federated site-searc
 
 ## Status log
 - 2026-12-17 screened
+
+- 2026-12-21 rejected: score 6 < threshold 7, federated site search not a RAG-NIMBF axis

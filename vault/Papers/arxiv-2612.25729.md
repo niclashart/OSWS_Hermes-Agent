@@ -6,7 +6,8 @@ year: 2026
 score: 7
 rubric: {A: 2, B: 2, C: 1, D: 2, E: 2}
 axis: [Datasets, Chunking]
-status: screened
+status: fit
+gap: misc-unclustered
 screened: 2026-12-17
 source: https://arxiv.org/abs/2612.25729
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.25729/paper.pdf
@@ -33,3 +34,5 @@ Expressible via `hf-generic`/`csv` dataset adapters; indexing-unit findings supp
 
 ## Status log
 - 2026-12-17 screened
+
+- 2026-12-21 fit → [[misc-unclustered]]

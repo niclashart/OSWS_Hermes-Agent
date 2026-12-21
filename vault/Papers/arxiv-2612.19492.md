@@ -6,7 +6,8 @@ year: 2026
 score: 8
 rubric: {A: 2, B: 2, C: 1, D: 1, E: 2}
 axis: [Evaluation]
-status: screened
+status: fit
+gap: evaluation-run-protocols
 screened: 2026-12-16
 source: https://arxiv.org/abs/2612.19492
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.19492/paper.pdf
@@ -31,3 +32,5 @@ Direct evidence that RAGAS (`ragas_enabled`) is unreliable on unanswerable/multi
 
 ## Status log
 - 2026-12-16 screened
+
+- 2026-12-21 fit → [[evaluation-run-protocols]]

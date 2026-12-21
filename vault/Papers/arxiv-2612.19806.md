@@ -6,7 +6,8 @@ year: 2026
 score: 8
 rubric: {A: 2, B: 2, C: 1, D: 2, E: 1}
 axis: [Evaluation]
-status: screened
+status: fit
+gap: robustness-poisoning
 screened: 2026-12-15
 source: https://arxiv.org/abs/2612.19806
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.19806/paper.pdf
@@ -32,3 +33,5 @@ Evaluation axis: "near-miss distractor adoption rate" as a `custom_metrics` addi
 
 ## Status log
 - 2026-12-15 screened
+
+- 2026-12-21 fit → [[robustness-poisoning]]

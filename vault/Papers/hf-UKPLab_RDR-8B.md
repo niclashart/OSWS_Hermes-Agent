@@ -5,7 +5,8 @@ year: 2026
 score: 9
 rubric: {A: 2, B: 2, C: 2, D: 1, E: 1}
 axis: [Embedding]
-status: screened
+status: fit
+gap: query-decomposition
 screened: 2026-12-19
 source: https://huggingface.co/UKPLab/RDR-8B
 paper: https://arxiv.org/abs/2612.18472
@@ -32,3 +33,5 @@ Slot-ready as `embedding_models: huggingface:UKPLab/RDR-8B` (root/single-hop mod
 
 ## Status log
 - 2026-12-19 screened
+
+- 2026-12-21 fit → [[query-decomposition]]

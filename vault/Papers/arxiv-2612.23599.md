@@ -5,7 +5,8 @@ year: 2026
 score: 8
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 1}
 axis: [Datasets]
-status: screened
+status: fit
+gap: misc-unclustered
 screened: 2026-12-19
 source: https://arxiv.org/abs/2612.23599
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.23599/paper.pdf
@@ -32,3 +33,5 @@ Datasets axis candidate (`dataset.name` adapter for DocsQA) plus a candidate ret
 
 ## Status log
 - 2026-12-19 screened
+
+- 2026-12-21 fit → [[misc-unclustered]]

@@ -6,7 +6,8 @@ year: 2026
 score: 8
 rubric: {A: 2, B: 2, C: 2, D: 1, E: 1}
 axis: [Reranking]
-status: screened
+status: fit
+gap: llm-reranker-cascade
 screened: 2026-12-18
 source: https://huggingface.co/srpone/zoowork-instinct-reranker-4b
 paper: https://arxiv.org/abs/2612.00868
@@ -32,3 +33,5 @@ Not a plug-in `reranker_models` value (CrossEncoder-only axis); keep/abstain thr
 
 ## Status log
 - 2026-12-18 screened
+
+- 2026-12-21 fit → [[llm-reranker-cascade]]
