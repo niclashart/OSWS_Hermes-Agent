@@ -32,3 +32,4 @@ Ready-to-use axis value: `reranker_models: huggingface:Yuanbao-Search/Yuanbao-Re
 - 2026-12-17 screened
 
 - 2026-12-21 proposed → proposals/hf-Yuanbao-Search_Yuanbao-Reranker-4B/config.yaml
+- 2026-12-21 impl-check: NIMBF exists, Blueprint missing

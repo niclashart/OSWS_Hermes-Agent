@@ -35,3 +35,4 @@ New axis value candidate: compare against `huggingface:BAAI/bge-reranker-v2-m3` 
 - 2026-12-17 screened
 
 - 2026-12-21 proposed → proposals/arxiv-2612.26959/config.yaml
+- 2026-12-21 impl-check: NIMBF exists, Blueprint missing

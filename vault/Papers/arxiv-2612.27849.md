@@ -34,3 +34,4 @@ Gap `hybrid-fusion`: sparse+dense joint candidate scoring and expansion are miss
 - 2026-12-18 screened
 
 - 2026-12-21 fit → [[hybrid-fusion]]
+- 2026-12-21 impl-check: NIMBF partial, Blueprint partial

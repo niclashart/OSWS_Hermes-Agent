@@ -34,3 +34,4 @@ Motivates answer-in-context custom metric beyond RAGAS faithfulness; fusion miti
 - 2026-12-16 screened
 
 - 2026-12-21 fit → [[query-decomposition]]
+- 2026-12-21 impl-check: NIMBF partial, Blueprint not-applicable
