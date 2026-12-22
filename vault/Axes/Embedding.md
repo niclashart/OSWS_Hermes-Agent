@@ -23,3 +23,6 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[hf-FrontiersMind_EmbeddingNandi-150M]] — 146M embedder, 16K context, En+Indic, MTEB avg 71.99 vs granite 50.97, Apache-2.0, slot-ready (8)
 - [[hf-FrontiersMind_EmbeddingNandi-450M]] — 32K-context Indic/Arabic multilingual embedder, MTEB avg 74.22 (8)
 - [[hf-UKPLab_RDR-8B]] — Recursive Dense Retrieval 8B embedder, multi-hop Recall@5 MuSiQue 80.14 vs Qwen3-8B 63.16, Apache-2.0, root-only ST slot-ready (9)
+- [[hf-Linkup-Platform_linkup-racine-late]] — 149M ColBERT-style multi-vector retriever (ModernBERT-style, BM25 text normalization), strong BEIR-15 nDCG@10 among ~150M late-interaction encoders. (8)
+- [[hf-Linkup-Platform_linkup-racine-late-xs]] — 17M-parameter (3.9M non-embedding) multi-vector retriever; tiny model with competitive BEIR-15 nDCG@10 vs 17M-33M late-interaction peers. (8)
+- [[hf-minishlab_blink-8M]] — Static (no-transformer) embedding model, 30,000×256 table, mean pooling; best of its size class on MTEB retrieval; CPU-fast baseline. (9)
