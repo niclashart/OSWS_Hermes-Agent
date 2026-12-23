@@ -19,3 +19,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[2612.08363]] — Similarity notion over structured + unstructured data with an abstain threshold: retrieve ... (7)
 - [[arxiv-2612.26861]] — WebSearchActions: schema.org SearchAction endpoints for federated site search (6, logged below threshold)
 - [[arxiv-2612.27849]] — AgreRank: sparse-dense consensus query expansion + geometric gating, training-free (9)
+- [[hf-Linkup-Platform_linkup-racine-sparse]] — 150M learned sparse (SPLADE) retriever, BEIR-13 nDCG@10 59.3, Apache-2.0, needs sparse provider (9)
