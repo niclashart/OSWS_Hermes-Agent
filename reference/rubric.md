@@ -6,8 +6,8 @@ Below 7 → only a row in `screening.csv`.
 | # | Criterion | 0 | 1 | 2 |
 |---|---|---|---|---|
 | A | Axis fit / novelty | unrelated to RAG pipelines | touches an existing RAG-NIMBF axis marginally | clear new option for an existing axis **or** new RAG technique (graph, agentic, self-reflective, …) that may need a new axis |
-| B | Evidence quality | no experiments / only anecdotes | experiments on one dataset or weak baselines | multiple datasets, strong baselines, ablations |
-| C | Reproducibility + license | no code, no model | code or weights, unclear license | code + weights under open license (MIT, Apache, CC-BY, …) |
+| B | Evidence quality | no experiments / only anecdotes | experiments, but only one dataset, or no comparison against named baselines | two or more datasets (or a multi-dataset benchmark) **and** comparison against baselines, both stated in the source |
+| C | Reproducibility + license | no code or weights linked (an announcement such as "will be released" counts as 0) | code or weights linked, license not stated or restrictive (e.g. non-commercial) | code linked (plus weights if the method has a trained model) **and** an open license stated (MIT, Apache, CC-BY, …) |
 | D | Feasibility on consumer GPU | needs > 48 GB VRAM or proprietary API only | runs with quantisation / small variant | runs on <= 24 GB VRAM or via Ollama |
 | E | Integration effort into RAG-NIMBF | needs framework redesign | new component / adapter needed | config value or small plug-in (new reranker, chunker, embedder, prompt) |
 
@@ -23,3 +23,5 @@ Below 7 → only a row in `screening.csv`.
   (new provider). Domain-specific fine-tunes (legal, single non-English language except German) A max 1.
 - GitHub releases: score only if the release adds a capability usable as a RAG-NIMBF axis value; otherwise 0 with reason `release: no new capability`.
 - In `screening.csv` the `reason` column must name the decisive criterion, e.g. `E=0: requires training loop`.
+- B and C: score only what the source you were given states. Never assume code, weights, a license, datasets or baselines. If it is not stated, take the lower score.
+- The `reason` column must name the evidence for any B = 2 or C = 2.
