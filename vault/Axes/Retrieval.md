@@ -20,3 +20,6 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.26861]] — WebSearchActions: schema.org SearchAction endpoints for federated site search (6, logged below threshold)
 - [[arxiv-2612.27849]] — AgreRank: sparse-dense consensus query expansion + geometric gating, training-free (9)
 - [[hf-Linkup-Platform_linkup-racine-sparse]] — 150M learned sparse (SPLADE) retriever, BEIR-13 nDCG@10 59.3, Apache-2.0, needs sparse provider (9)
+- [[arxiv-2612.37322]] — entity-title recursive retrieval for multi-hop, training-free (8)
+- [[arxiv-2612.36907]] — offline-compiled passage graph, cheap online graph retrieval (7)
+- [[arxiv-2612.36692]] — LLM-free entity walk: +10 pp Recall@5 on titled corpora, not on news (9)

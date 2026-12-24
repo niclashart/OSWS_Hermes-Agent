@@ -57,3 +57,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.19806]] — Near-miss context contamination + language-asymmetric evidence arbitration as generator robustness metrics (8)
 - [[arxiv-2612.23682]] — Romanized code-mixed queries collapse correctness (-21.6 pp) while faithfulness metrics barely move (9)
 - [[arxiv-2612.19492]] — RAGLynx: RAGAS evaluator only 46.0% correct (11.7% on unanswerable); validate evaluators before optimizing (8)
+- [[arxiv-2612.35738]] — evidence ladder: HotpotQA, NQ, PopQA are retrieval-saturated (7)

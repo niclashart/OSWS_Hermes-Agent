@@ -44,3 +44,5 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.28510]] — QMMR: redundancy-aware reranking (MMR vs quantum-inspired density matrix), −35.9/−46.5% redundancy (8)
 - [[arxiv-2612.27849]] — AgreRank: sparse-dense consensus anchors for query expansion before reranking, +3.4–5.7% over Dense+CE (9)
 - [[hf-srpone_zoowork-instinct-reranker-4b]] — 4B reranker + calibrated 0.5 keep/abstain threshold, +3.49 avg over Qwen3-Reranker-4B (8)
+- [[arxiv-2612.36112]] — reasoning LLM reranker costs 16–24x tokens, no general gain (7)
+- [[arxiv-2612.36574]] — threshold-transferable reranker training (released weights video-only) (7)
