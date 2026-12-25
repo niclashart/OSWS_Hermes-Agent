@@ -96,3 +96,5 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.20088]] — ImpliRead: implicit memory retrieval via KV-state joint reads (screening + joint read) (7)
 - [[arxiv-2612.20687]] — MSFC: utility-aware demonstration-memory reranking for tool calling (7)
 - [[arxiv-2612.21852]] — ATOM: agentic Retrieve/Read/Reason trajectory planning with lookahead for multimodal document QA (8)
+- [[arxiv-2612.32455]] — MANTA: information-adaptive context compression with Matryoshka tokens (8)
+- [[arxiv-2612.33889]] — Query-biased snippets rarely beat full documents; precomputed summaries keep most accuracy (7)

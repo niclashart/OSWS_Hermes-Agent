@@ -58,3 +58,5 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.23682]] — Romanized code-mixed queries collapse correctness (-21.6 pp) while faithfulness metrics barely move (9)
 - [[arxiv-2612.19492]] — RAGLynx: RAGAS evaluator only 46.0% correct (11.7% on unanswerable); validate evaluators before optimizing (8)
 - [[arxiv-2612.35738]] — evidence ladder: HotpotQA, NQ, PopQA are retrieval-saturated (7)
+- [[arxiv-2612.34986]] — Rashomon Recall: benchmark choice decides which memory system wins (8)
+- [[arxiv-2612.34434]] — HeadAxis: contextual hallucination detection from attention-head probes (7)

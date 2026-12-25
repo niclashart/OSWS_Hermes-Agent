@@ -46,3 +46,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[hf-srpone_zoowork-instinct-reranker-4b]] — 4B reranker + calibrated 0.5 keep/abstain threshold, +3.49 avg over Qwen3-Reranker-4B (8)
 - [[arxiv-2612.36112]] — reasoning LLM reranker costs 16–24x tokens, no general gain (7)
 - [[arxiv-2612.36574]] — threshold-transferable reranker training (released weights video-only) (7)
+- [[arxiv-2612.34997]] — OVHead: training-free LLM reranking via OV-circuit attribution (9)
