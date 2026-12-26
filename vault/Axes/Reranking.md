@@ -47,3 +47,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.36112]] — reasoning LLM reranker costs 16–24x tokens, no general gain (7)
 - [[arxiv-2612.36574]] — threshold-transferable reranker training (released weights video-only) (7)
 - [[arxiv-2612.34997]] — OVHead: training-free LLM reranking via OV-circuit attribution (9)
+- [[arxiv-2612.40094]] — Rerank a hybrid top-50/100 pool under a token budget; zero-shot MiniLM suffices (7)
