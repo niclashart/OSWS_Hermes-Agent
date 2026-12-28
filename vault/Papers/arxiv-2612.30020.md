@@ -6,7 +6,8 @@ year: 2026
 score: 7
 rubric: {A: 2, B: 2, C: 0, D: 2, E: 1}
 axis: [Retrieval]
-status: screened
+status: fit
+gap: graph-retrieval
 screened: 2026-12-26
 source: https://arxiv.org/abs/2612.30020
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.30020/paper.pdf
@@ -35,3 +36,4 @@ Not expressible: needs an entity/proposition graph and set selection (gap `graph
 
 ## Status log
 - 2026-12-26 screened
+- 2026-12-28 fit → [[graph-retrieval]]

@@ -6,7 +6,8 @@ year: 2026
 score: 9
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 1}
 axis: [Retrieval]
-status: screened
+status: fit
+gap: learned-sparse-retrieval
 screened: 2026-12-23
 source: https://huggingface.co/Linkup-Platform/linkup-racine-sparse
 summary: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/hf-Linkup-Platform_linkup-racine-sparse/summary.md
@@ -30,3 +31,4 @@ The collector slot line is not usable: this is a `SparseEncoder`, not a dense em
 
 ## Status log
 - 2026-12-23 screened
+- 2026-12-28 fit → [[learned-sparse-retrieval]]

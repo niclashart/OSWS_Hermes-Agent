@@ -6,7 +6,7 @@ year: 2026
 score: 7
 rubric: {A: 1, B: 2, C: 0, D: 2, E: 2}
 axis: [Reranking]
-status: screened
+status: proposed
 screened: 2026-12-26
 source: https://arxiv.org/abs/2612.40094
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.40094/paper.pdf
@@ -35,3 +35,4 @@ Partly expressible: `retrieval_strategy: hybrid`, `retrieval_fetch_k`, `reranker
 
 ## Status log
 - 2026-12-26 screened
+- 2026-12-28 proposed: proposals/arxiv-2612.40094/config.yaml

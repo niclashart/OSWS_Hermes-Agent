@@ -3,21 +3,22 @@ gap: grounding-abstention-metrics
 title: "Grounding, hallucination, attribution and abstention metrics"
 axis: Evaluation
 status: open
-papers: 9
+papers: 10
 effort: S
 first_seen: 2026-11-02
-updated: 2026-12-15
+updated: 2026-12-28
 tags: [rag-radar, gap, Evaluation]
 ---
 # Gap: Grounding, hallucination, attribution and abstention metrics
 
-**Axis:** [[Evaluation]] · **Papers:** 9 · **Effort:** S · **Status:** open
+**Axis:** [[Evaluation]] · **Papers:** 10 · **Effort:** S · **Status:** open
 
 ## What RAG-NIMBF would need
 - Custom-metric plugins (existing `custom_metrics` interface): hallucination subtype (`hallucination_taxonomy`), reference-free completeness (response / field level), part-level grounding (`dataset_part_field`), supported-claim / attribution rate, citation faithfulness (cited source supports the claim), number-source traceability, provenance-violation rate, grounding-gated execution accuracy for text-to-SQL
 - Abstention evaluation with content-sufficiency labels: `abstention_label_mode: gold_doc | content_sufficiency | both`, `sufficiency_judge`, `sufficiency_gate_source: judge | retrieval_score`; abstention precision and answerability AUROC
 - Independent verifier component (separate context from the writer)
 - Dataset adapters: web attribution / abstention probes, claim-verification sets, text-to-SQL (schema + execution harness), financial hallucination (PHANTOM)
+- White-box hallucination probe over attention-head outputs (needs generator internals, not possible via Ollama/OpenAI API)
 
 ## Why not expressible today
 Hallucination-specific metrics beyond RAGAS faithfulness are on the not-expressible list in `reference/nimbf-capabilities.md`; refusal detection and `gold_doc` retrieval metrics exist, but abstention is scored against gold-document presence only and there is no per-claim / per-type grounding metric.
@@ -34,9 +35,11 @@ Hallucination-specific metrics beyond RAGAS faithfulness are on the not-expressi
 | [[arxiv-2612.11688]] | 2026-12-09 | 8 | "Public EX overstates the copy's execution match by 10.0 points for Claude Sonnet 5.5 and 2.9 for GPT-5.4 (all conditions), and by 40.0 and 14.0 points on incomplete top-5 retrievals." (Abstract) |
 | [[arxiv-2612.13449]] | 2026-12-09 | 8 | "On two held-out corpora never seen before -- enterprise SEC filings and research papers -- the same 4B production system reaches 83.3% correct-or-partial, roughly nine times the bare 4B (9.2%) and 6.3 points above flat top-10 retrieval on the same model, with zero confabulated values." (Abstract) |
 | [[2612.14537]] | 2026-12-10 | 8 | "Increasing retrieval depth does not reliably improve Macro-F1" (Abstract) |
+| [[arxiv-2612.34434]] | 2026-12-25 | 7 | "Across four RAG hallucination benchmarks and three model families, HeadAxis performs strongly against existing white-box detectors, including both headwise probing and response-pooling baselines." (Sec. Conclusion) |
 
 ## Effort & dependencies
 Small per metric (~3–5 days each: one custom-metric class + judge prompt + aggregation); dataset adapters (text-to-SQL execution harness, web probes) are the larger part. Composes with the existing Evaluation axis.
 
 ## Status log
 - 2026-12-15 migrated from proposals/*/new-axis.md (9 papers)
+- 2026-12-28 +1: [[arxiv-2612.34434]]

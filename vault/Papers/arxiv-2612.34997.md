@@ -6,7 +6,8 @@ year: 2026
 score: 9
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 1}
 axis: [Reranking]
-status: screened
+status: fit
+gap: llm-reranker-cascade
 screened: 2026-12-25
 source: https://arxiv.org/abs/2612.34997
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.34997/paper.pdf
@@ -33,3 +34,4 @@ Not expressible: `reranker_model` only takes `huggingface:` cross-encoders (gap 
 
 ## Status log
 - 2026-12-25 screened
+- 2026-12-28 fit → [[llm-reranker-cascade]]

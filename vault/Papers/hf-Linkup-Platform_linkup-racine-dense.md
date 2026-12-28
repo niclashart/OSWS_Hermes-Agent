@@ -6,7 +6,8 @@ year: 2026
 score: 8
 rubric: {A: 1, B: 2, C: 2, D: 2, E: 1}
 axis: [Embedding]
-status: screened
+status: fit
+gap: hf-embedder-load-options
 screened: 2026-12-23
 source: https://huggingface.co/Linkup-Platform/linkup-racine-dense
 summary: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/hf-Linkup-Platform_linkup-racine-dense/summary.md
@@ -30,3 +31,4 @@ Slot `embedding_models: huggingface:Linkup-Platform/linkup-racine-dense` does **
 
 ## Status log
 - 2026-12-23 screened
+- 2026-12-28 fit → [[hf-embedder-load-options]]

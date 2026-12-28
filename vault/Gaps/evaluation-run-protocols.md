@@ -3,15 +3,15 @@ gap: evaluation-run-protocols
 title: "Evaluation run protocols: multi-run, judge reliability, dialogue simulation, diagnostics"
 axis: Evaluation
 status: open
-papers: 7
+papers: 8
 effort: M
 first_seen: 2026-11-04
-updated: 2026-12-21
+updated: 2026-12-28
 tags: [rag-radar, gap, Evaluation]
 ---
 # Gap: Evaluation run protocols: multi-run, judge reliability, dialogue simulation, diagnostics
 
-**Axis:** [[Evaluation]] · **Papers:** 7 · **Effort:** M · **Status:** open
+**Axis:** [[Evaluation]] · **Papers:** 8 · **Effort:** M · **Status:** open
 
 ## What RAG-NIMBF would need
 - `benchmark_runs: <n>` (seed / temperature variation) with `run_aggregation: mean | any_run | every_run` over existing metrics
@@ -19,6 +19,7 @@ tags: [rag-radar, gap, Evaluation]
 - Dynamic multi-turn evaluation: dataset-adapter type `dynamic-simulation` (simulated-user LLM, per-turn context) with a conversation cache (`eval_simulation_cache_path`)
 - Post-run fault localization (`fault_localization: none | llm`, `benchmark/diagnostics.py` over checkpoint logs) and per-step trajectory audit with per-step LLM-judge harm metric for the MCP agentic mode
 - Grid forecasting / pruning before execution (`matrix_pruning: none | forecast`) with predicted-vs-measured reporting
+- Evidence-ladder audit per dataset: fixed reader with none / dense / strongest / gold evidence (gold-evidence rung is missing) to flag retrieval-saturated benchmarks
 
 ## Why not expressible today
 RAG-NIMBF executes each configuration once over a static question set and reports single-run means; there is no repeat/aggregation key, no judge-agreement metric, no simulated multi-turn adapter and no diagnostic layer that attributes a score drop to a stage.
@@ -33,6 +34,7 @@ RAG-NIMBF executes each configuration once over a static question set and report
 | [[arxiv-2611.31266]] | 2026-11-27 | 7 | "the retrieval hit rate is 69.4% when the correct page is found in at least one run, but 50.9% when it must be found in all ten." (Abstract) |
 | [[arxiv-2611.31269]] | 2026-11-27 | 7 | "Withholding the reference causes evaluation fidelity to collapse: frontier agreement drops to κ = 0.557 ± 0.022, and providing retrieved literature passages yields virtually no improvement (κ = 0.576 ± 0.024)." (Abstract) |
 | [[arxiv-2612.19492]] | 2026-12-16 | 8 | "the RAGLynx evaluator achieves 90.7% correctness compared to 66.3% for RAGChecker and 46.0% for RAGAS, with the largest gains on multiple-choice and unanswerable queries (Abstract)" |
+| [[arxiv-2612.35738]] | 2026-12-24 | 7 | "On three benchmarks, the strongest pipeline improves on dense retrieval by at most 3.5 F1 for two reader families" (Abstract) |
 
 ## Effort & dependencies
 Medium overall; the pieces are independent: multi-run ~2–3 days (S), judge agreement ~3–4 days, fault localization ~3–5 days, simulation adapter ~1 week, forecaster ~1 week (value grows with grid size), trajectory audit L. Multi-run is the highest value-per-effort item (2026-11 gap report).
@@ -40,3 +42,4 @@ Medium overall; the pieces are independent: multi-run ~2–3 days (S), judge agr
 ## Status log
 - 2026-12-15 migrated from proposals/*/new-axis.md (6 papers)
 - 2026-12-21 added [[arxiv-2612.19492]]
+- 2026-12-28 +1: [[arxiv-2612.35738]]

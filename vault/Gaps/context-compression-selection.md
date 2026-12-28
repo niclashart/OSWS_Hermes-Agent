@@ -3,15 +3,15 @@ gap: context-compression-selection
 title: "Context compression / selection under a token budget"
 axis: New-Techniques
 status: open
-papers: 17
+papers: 19
 effort: M
 first_seen: 2026-10-28
-updated: 2026-12-21
+updated: 2026-12-28
 tags: [rag-radar, gap, New-Techniques]
 ---
 # Gap: Context compression / selection under a token budget
 
-**Axis:** [[New-Techniques]] · **Papers:** 17 · **Effort:** M · **Status:** open
+**Axis:** [[New-Techniques]] · **Papers:** 19 · **Effort:** M · **Status:** open
 
 ## What RAG-NIMBF would need
 - Pipeline stage between reranking and prompt assembly with a `Compressor` / `ContextSelector` protocol (`compress(query, documents, budget) -> documents`), e.g. `benchmark/context_compression.py`
@@ -19,6 +19,8 @@ tags: [rag-radar, gap, New-Techniques]
 - Variants: extractive compressors and evidence extractors (trim-1, LEAN, EffComp), set-aware selectors (Vernier, CURATOR decision models), CPU pre-prefill selectors (AtFree), claim extraction / context preparation, structure-completed evidence units rebuilt from page structure (`context_builder: raw | evidence-units`, needs `corpus_parser` structure retention)
 - Generator-side variants that change the LLM interface: soft / latent compression (`soft:<model>`, optional test-time refinement), optical (pixel-space) prefix tokens, diffusion-based latent stitching, KV-cache evidence-chain reuse under a byte budget
 - Metrics: token counts before/after, compression rate, compression-aware accuracy, evidence preservation (supporting-fact / needle recall) under budget, budgeted source-bound evidence metrics (`evidence_token_budget`); dataset adapters exposing evidence annotations
+- Query-biased snippet / pre-computed section-summary context representations (`context_representation: full | extractive_snippet | abstractive_snippet | section_summary`)
+- Loss-tolerance-conditioned per-chunk token budget for latent compression (MANTA)
 
 ## Why not expressible today
 Context compression / selection under a token budget is on the not-expressible list in `reference/nimbf-capabilities.md`. The pipeline goes retrieval → optional reranker → prompt; `generation_context_k` only truncates the document count and nothing budgets tokens or swaps selection strategies.
@@ -43,6 +45,8 @@ Context compression / selection under a token budget is on the not-expressible l
 | [[arxiv-2612.28510]] | 2026-12-18 | 8 | "all redundancy-aware strategies reduce semantic redundancy … by up to 35.9% in the extractive setting and up to 46.5% in the abstractive one, at the cost of a moderate drop in BERTScore. (Abstract)" |
 | [[arxiv-2612.18709]] | 2026-12-14 | 9 | "R3Trace improves over the strongest baselines by an average relative gain of 20% in answer accuracy, 12% in evidence F1, and 28% in evidence recall, all while remaining inspectable (Abstract)" |
 | [[arxiv-2612.20687]] | 2026-12-15 | 7 | "Across three Qwen3.5 model sizes, MSFC scores higher on both metrics than Zero-Memory, Static-Memory, Dense-Select, Sparse-Select (BM25), and the two cluster-based baselines. (Abstract)" |
+| [[arxiv-2612.32455]] | 2026-12-25 | 8 | "MANTA consistently outperforms existing context compression methods across different compression ratios, improving average token-F1 by 9.3% relative in domain and 5.4% out of domain over the strongest compression-matched baseline." (Sec. Abstract) |
+| [[arxiv-2612.33889]] | 2026-12-25 | 7 | "no snippet method consistently improved answer accuracy over the original pages. Extractive snippets cut query-time latency by over 75%, but at substantially lower accuracy." (Sec. Conclusion) |
 
 ## Effort & dependencies
 Medium (~3–5 days for the protocol + one extractive adapter and token logging; evidence-annotation metrics ~1–2 weeks). Text-in/text-out compressors fit the protocol directly; soft, optical, latent-stitching and KV-cache variants need generator-provider changes (L) and are only worth it with open weights. Overlaps with token-budget needs in [[llm-reranker-cascade]] (assessment) and [[conversational-memory]].
@@ -52,3 +56,4 @@ Medium (~3–5 days for the protocol + one extractive adapter and token logging;
 - 2026-12-21 added [[arxiv-2612.28510]]
 - 2026-12-21 added [[arxiv-2612.18709]]
 - 2026-12-21 added [[arxiv-2612.20687]]
+- 2026-12-28 +2: [[arxiv-2612.32455]], [[arxiv-2612.33889]]

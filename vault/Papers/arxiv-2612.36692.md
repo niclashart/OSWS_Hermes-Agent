@@ -6,7 +6,8 @@ year: 2026
 score: 9
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 1}
 axis: [Retrieval]
-status: screened
+status: fit
+gap: graph-retrieval
 screened: 2026-12-24
 source: https://arxiv.org/abs/2612.36692
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.36692/paper.pdf
@@ -35,3 +36,4 @@ Retrieval axis, graph retrieval gap; not expressible today.
 
 ## Status log
 - 2026-12-24 screened
+- 2026-12-28 fit → [[graph-retrieval]]

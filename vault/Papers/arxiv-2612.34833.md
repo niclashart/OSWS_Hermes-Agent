@@ -6,7 +6,7 @@ year: 2026
 score: 7
 rubric: {A: 2, B: 1, C: 0, D: 2, E: 2}
 axis: [Prompting]
-status: screened
+status: rejected
 screened: 2026-12-25
 source: https://arxiv.org/abs/2612.34833
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.34833/paper.pdf
@@ -33,3 +33,4 @@ Partly: a new `prompt_template` value would be needed (not among the supported o
 
 ## Status log
 - 2026-12-25 screened
+- 2026-12-28 rejected: preliminary evidence (30 Italian questions, commercial assistants); new prompt would also need a poisoned corpus to test

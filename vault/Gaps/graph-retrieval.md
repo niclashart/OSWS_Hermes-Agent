@@ -3,15 +3,15 @@ gap: graph-retrieval
 title: "Graph / knowledge-graph retrieval"
 axis: Retrieval
 status: open
-papers: 13
+papers: 17
 effort: L
 first_seen: 2026-11-11
-updated: 2026-12-15
+updated: 2026-12-28
 tags: [rag-radar, gap, Retrieval]
 ---
 # Gap: Graph / knowledge-graph retrieval
 
-**Axis:** [[Retrieval]] · **Papers:** 13 · **Effort:** L · **Status:** open
+**Axis:** [[Retrieval]] · **Papers:** 17 · **Effort:** L · **Status:** open
 
 ## What RAG-NIMBF would need
 - Graph index built at ingestion: OpenIE / entity-relation extraction, subject–document ontology (no-LLM variant), optional ontology induction (`kg_ontology: none | autoinduced | fixed`), document-level evidence links, n-ary hyperedges
@@ -21,6 +21,9 @@ tags: [rag-radar, gap, Retrieval]
 - Evidence-intervention layer on the graph (`evidence_intervention: none | severed_path | distractors | hub | counterfactual`)
 - Metrics: index build cost (LLM calls, tokens, $), deletion correctness (graph after delete ≡ fresh index), complete-evidence recall, rule-violation rate
 - Dataset adapters: MuSiQue / HotpotQA / 2WikiMultiHopQA (via `hf-generic`), TUSI, Text2KGBench / MINE, biomedical QA
+- Graph-based set-level top-k selection after scoring (KNIT)
+- Offline-compiled passage-to-passage edges with cheap online propagation (HighwayRAG)
+- Triplet second index searched by the same BM25 + dense + reranker pipeline, no graph store (`retrieval_secondary_index: triplets`)
 
 ## Why not expressible today
 Graph RAG / knowledge-graph retrieval is on the "Not expressible today" list in `reference/nimbf-capabilities.md`; `retrieval_strategy` offers only `similarity`, `mmr` and LLM multi-hop follow-ups over a flat vector index, and there is no graph store or graph ingestion stage.
@@ -41,9 +44,14 @@ Graph RAG / knowledge-graph retrieval is on the "Not expressible today" list in 
 | [[arxiv-2612.11687]] | 2026-12-09 | 8 | "MedNav improves micro-F1 over retrieval augmentation by 3.9 to 25.0 points, reaching 74.6, with no NCCI, add-on, or unit-limit violations" (Abstract) |
 | [[2612.15075]] | 2026-12-10 | 7 | "Graph expansion improved Complete Evidence Recall by 28.5 and 28 percentage points in Persian and English" (Abstract) |
 | [[arxiv-2612.16054]] | 2026-12-11 | 8 | "On standard PubMedQA, the full four-layer model achieves ≈94% Blind Judge Faithfulness, ≈96% Clinical Correctness, and 100% Decision Accuracy, outperforming both Okapi BM25 (≈82%/82%/83%) ... while collapsing 95% bootstrap confidence intervals from ±25% to ±3%." (Abstract) |
+| [[arxiv-2612.30020]] | 2026-12-26 | 7 | "KNIT raises it on all 25 pipeline-corpus pairs, significantly on 23. On the three Wikipedia corpora, the average gain is 10.6 to 13.7 points." (Abstract) |
+| [[arxiv-2612.36692]] | 2026-12-24 | 9 | "The walk raised macro Recall@5 from 70.3 to 80.4 (+10.08 points, 95% CI [9.23, 10.92]), with gains on every dataset" (Abstract) |
+| [[arxiv-2612.36907]] | 2026-12-24 | 7 | "Controlled experiments on MuSiQue show a 13.3-fold propagation-module speedup over original-graph PPR with nearly unchanged coverage." (Abstract) |
+| [[arxiv-2612.40121]] | 2026-12-26 | 7 | "inlining the identical verbalized triplets into document bodies lowers retrieval below the text-only baseline, while indexing them separately raises recall@10 by +9.1pp on a 762-query gold set." (Abstract) |
 
 ## Effort & dependencies
 Large (~2–3 weeks for a first generic graph adapter; most per-paper estimates are L). Build one shared graph component (index + store + traversal interface) and add the paper-specific traversal policies as values; reuses the cross-encoder reranker and `llm_models`. Open: which graph store (in-memory vs. external), and reduced corpus scale for >24 GB setups. Prerequisite for the graph part of [[conversational-memory]] (CompassRAG) and [[robustness-poisoning]] (BadCarrier).
 
 ## Status log
 - 2026-12-15 migrated from proposals/*/new-axis.md (13 papers)
+- 2026-12-28 +4: [[arxiv-2612.30020]], [[arxiv-2612.36692]], [[arxiv-2612.36907]], [[arxiv-2612.40121]]

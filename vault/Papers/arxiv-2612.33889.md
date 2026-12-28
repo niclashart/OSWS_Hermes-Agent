@@ -6,7 +6,8 @@ year: 2026
 score: 7
 rubric: {A: 2, B: 2, C: 0, D: 2, E: 1}
 axis: [New-Techniques]
-status: screened
+status: fit
+gap: context-compression-selection
 screened: 2026-12-25
 source: https://arxiv.org/abs/2612.33889
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.33889/paper.pdf
@@ -33,3 +34,4 @@ Not expressible: no context compression or summary index (gaps `context-compress
 
 ## Status log
 - 2026-12-25 screened
+- 2026-12-28 fit → [[context-compression-selection]]

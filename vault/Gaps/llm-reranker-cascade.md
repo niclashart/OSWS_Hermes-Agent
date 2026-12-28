@@ -3,15 +3,15 @@ gap: llm-reranker-cascade
 title: "LLM / generative reranker providers and reranker cascades"
 axis: Reranking
 status: open
-papers: 15
+papers: 17
 effort: M
 first_seen: 2026-10-30
-updated: 2026-12-21
+updated: 2026-12-28
 tags: [rag-radar, gap, Reranking]
 ---
 # Gap: LLM / generative reranker providers and reranker cascades
 
-**Axis:** [[Reranking]] · **Papers:** 15 · **Effort:** M · **Status:** open
+**Axis:** [[Reranking]] · **Papers:** 17 · **Effort:** M · **Status:** open
 
 ## What RAG-NIMBF would need
 - Reranker provider kinds beside `CrossEncoder` in `benchmark/reranker.py`: generative yes/no log-odds scorer (Qwen3-Reranker style, optional PEFT/LoRA adapter, `reranker_prompt_instruct`, `reranker_max_input_tokens`), LLM pointwise (single assessment pass), LLM listwise (with dealing schedule / window config), clause-decomposition judge, generator-trace + scorer listwise
@@ -20,6 +20,8 @@ tags: [rag-radar, gap, Reranking]
 - Decision outputs: `reranker_decision_threshold` (keep/discard) and `reranker_answer_trigger` (abstain when max P(yes) is below threshold); `context_token_budget` for assessment
 - Logging of per-query LLM reranker calls / tokens / energy into efficiency tracking
 - Metrics: instruction-following (clause-satisfaction rate), citation-share Spearman (needs engine-citation labels dataset)
+- White-box (transformers) attribution reranker using hidden states and OV-circuit projections
+- Reasoning setwise LLM reranker with token-cost reporting
 
 ## Why not expressible today
 `reference/nimbf-capabilities.md`: `reranker_models` accepts only `huggingface:` sentence-transformers `CrossEncoder` models, one model, "LLM rerankers = new provider". Causal-LM yes/no rerankers loaded as CrossEncoder produce garbage; listwise, cascaded or decision-thresholded reranking has no config key.
@@ -42,6 +44,8 @@ tags: [rag-radar, gap, Reranking]
 | [[arxiv-2612.23681]] | 2026-12-16 | 7 | "our three-model MiniLM pipeline placed second among 50 teams (0.723 nDCG@5), above PRISM (0.712), with deterministic rankings and without its $0.146 per-query API cost (Abstract)" |
 | [[arxiv-2612.25077]] | 2026-12-16 | 7 | "tQL substantially improves the estimation of relevance-based LMs … boosting average nDCG@10 across all four combinations of first-stage retriever (BM25 or QL) and relevance model (RM1 or RM3). (Sec. 1)" |
 | [[hf-srpone_zoowork-instinct-reranker-4b]] | 2026-12-18 | 8 | "Set F1 67.2 vs 55.0 and abstention 75.3 vs 65.1 for Qwen3-Reranker-4B. (Model card)" |
+| [[arxiv-2612.34997]] | 2026-12-25 | 9 | "OVHead achieves the highest average NDCG@10 on all three backbones, reaching 49.33 on SmolLM3-3B, 53.44 on Qwen3-4B-Instruct, and 53.30 on Llama-3.1-8B-Instruct." (Sec. 4.2) |
+| [[arxiv-2612.36112]] | 2026-12-24 | 7 | "on BRIGHT the 14B GRPO model improves on SFT by .040 (reported: .038)" (Abstract) |
 
 ## Effort & dependencies
 Medium (~1 week for a generic generative/LLM provider + cascade list; single provider classes are 3–5 days each). Reuses the existing `Reranker` protocol and `llm_models` plumbing. The learned pre-filter (arXiv:2611.16488) is blocked on a proprietary teacher and unreleased weights. Late-interaction rerankers are tracked in [[late-interaction-retrieval]].
@@ -53,3 +57,4 @@ Medium (~1 week for a generic generative/LLM provider + cascade list; single pro
 - 2026-12-21 added [[arxiv-2612.23681]]
 - 2026-12-21 added [[arxiv-2612.25077]]
 - 2026-12-21 added [[hf-srpone_zoowork-instinct-reranker-4b]]
+- 2026-12-28 +2: [[arxiv-2612.34997]], [[arxiv-2612.36112]]

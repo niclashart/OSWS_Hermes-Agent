@@ -3,15 +3,15 @@ gap: conversational-memory
 title: "Conversational / agent memory lifecycle and multi-turn retrieval"
 axis: New-Techniques
 status: open
-papers: 9
+papers: 11
 effort: L
 first_seen: 2026-11-07
-updated: 2026-12-21
+updated: 2026-12-28
 tags: [rag-radar, gap, New-Techniques]
 ---
 # Gap: Conversational / agent memory lifecycle and multi-turn retrieval
 
-**Axis:** [[New-Techniques]] · **Papers:** 9 · **Effort:** L · **Status:** open
+**Axis:** [[New-Techniques]] · **Papers:** 11 · **Effort:** L · **Status:** open
 
 ## What RAG-NIMBF would need
 - Memory-construction stage between dataset and retriever: `memory_construction` / `conversational_memory: none | transcript-rag | compaction | semantic_boundaries | agentic` with `memory_tier_count`, `memory_decay`, `memory_reinforcement`
@@ -19,6 +19,8 @@ tags: [rag-radar, gap, New-Techniques]
 - Evolving (stateful) embedding provider with an `index_update` lifecycle (`embedding_memory: none | evolving`)
 - Retrieval units for dialogue: contiguous-span selector, multi-granularity units under a token budget; dynamic evidence memory across turns (`conversation_turns`)
 - Multi-turn / paired evaluation mode (same questions to both arms, McNemar) and conversational-memory dataset adapters (LongMemEval, LoCoMo)
+- Replay evaluation as history grows against changing answer keys (LSREP), with a not-found / not-kept / misread failure split
+- Selective (lazy) indexing: pre-encode anchor passages only, encode further candidates at query time under a budget
 
 ## Why not expressible today
 RAG-NIMBF benchmarks are single-turn and stateless: the index is built once and queried independently, embedders are stateless, and no axis transforms dialogue history into a memory store.
@@ -35,6 +37,8 @@ RAG-NIMBF benchmarks are single-turn and stateless: the index is built once and 
 | [[2612.14996]] | 2026-12-10 | 8 | "dynamic evidence memory compresses retrieval history without compromising reasoning, while dynamic retrieval improves evidence acquisition." (Abstract) |
 | [[arxiv-2612.04967]] | 2026-12-19 | 7 | "On the Stockholm cohort, a Vendi count over sentence embeddings finds 7.6 distinct questions per 40 exported free draws, against 12.2 to 14.8 for constrained questions. (Abstract)" |
 | [[arxiv-2612.20088]] | 2026-12-15 | 7 | "the reader answers 70.66% correctly with ImpliRead, against 44.34% with the strongest off-the-shelf model and 68.39% with Qwen3-Reranker-8B fine-tuned on ImpliMem, at 0.36x that reranker's latency and 0.10x its FLOPs (Abstract)" |
+| [[arxiv-2612.34986]] | 2026-12-25 | 8 | "With a 2,000-token memory, plain vector search with dates is 11.1 points ahead of ICE, a memory we built, on LongMemEval, and ICE is 17.4 points ahead on six people's real chat histories" (Sec. Abstract) |
+| [[arxiv-2612.39862]] | 2026-12-28 | 7 | "DevMem performs best on both answering and retrieval, exceeding A-Mem, the strongest baseline, by 7.50 percentage points in answer accuracy and 6.80 points in Recall@10." (Sec. 5.3.1) |
 
 ## Effort & dependencies
 Large (~2–3 weeks): stateful multi-turn evaluation and an index-mutation API are new infrastructure; individual components (span selector, compaction prompt) are small. The LongMemEval adapter is shared with [[context-compression-selection]] (Vernier). RL-trained policies are out of scope; benchmark released behaviour only.
@@ -43,3 +47,4 @@ Large (~2–3 weeks): stateful multi-turn evaluation and an index-mutation API a
 - 2026-12-15 migrated from proposals/*/new-axis.md (7 papers)
 - 2026-12-21 added [[arxiv-2612.04967]]
 - 2026-12-21 added [[arxiv-2612.20088]]
+- 2026-12-28 +2: [[arxiv-2612.34986]], [[arxiv-2612.39862]]

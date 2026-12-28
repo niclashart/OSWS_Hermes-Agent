@@ -6,7 +6,8 @@ year: 2026
 score: 8
 rubric: {A: 1, B: 2, C: 2, D: 2, E: 1}
 axis: [Embedding]
-status: screened
+status: fit
+gap: late-interaction-retrieval
 screened: 2026-12-22
 source: https://huggingface.co/Linkup-Platform/linkup-racine-late-xs
 summary: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/hf-Linkup-Platform_linkup-racine-late-xs/summary.md
@@ -30,3 +31,5 @@ Slot: `embedding_models: huggingface:Linkup-Platform/linkup-racine-late-xs`.
 
 ## Status log
 - 2026-12-22 screened
+- 2026-12-28 fit → [[late-interaction-retrieval]]
+- 2026-12-28 correction: the `embedding_models:` slot line does not apply, this is a multi-vector model

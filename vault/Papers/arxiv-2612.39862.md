@@ -6,7 +6,8 @@ year: 2026
 score: 7
 rubric: {A: 2, B: 2, C: 0, D: 2, E: 1}
 axis: [New-Techniques]
-status: screened
+status: fit
+gap: conversational-memory
 screened: 2026-12-28
 source: https://arxiv.org/abs/2612.39862
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.39862/paper.pdf
@@ -33,3 +34,4 @@ Not expressible: selective embedding plus query-time encoding is no existing ret
 
 ## Status log
 - 2026-12-28 screened
+- 2026-12-28 fit → [[conversational-memory]]

@@ -6,7 +6,8 @@ year: 2026
 score: 8
 rubric: {A: 2, B: 2, C: 2, D: 2, E: 0}
 axis: [Evaluation]
-status: screened
+status: fit
+gap: conversational-memory
 screened: 2026-12-25
 source: https://arxiv.org/abs/2612.34986
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.34986/paper.pdf
@@ -33,3 +34,4 @@ Not expressible: no multi-turn/memory evaluation (gaps `conversational-memory`, 
 
 ## Status log
 - 2026-12-25 screened
+- 2026-12-28 fit → [[conversational-memory]]

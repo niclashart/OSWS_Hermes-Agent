@@ -6,7 +6,7 @@ year: 2026
 score: 9
 rubric: {A: 1, B: 2, C: 2, D: 2, E: 2}
 axis: [Embedding]
-status: screened
+status: proposed
 screened: 2026-12-22
 source: https://huggingface.co/minishlab/blink-8M
 summary: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/hf-minishlab_blink-8M/summary.md
@@ -30,3 +30,4 @@ Slot: `embedding_models: huggingface:minishlab/blink-8M`.
 
 ## Status log
 - 2026-12-22 screened
+- 2026-12-28 proposed: proposals/hf-minishlab_blink-8M/config.yaml

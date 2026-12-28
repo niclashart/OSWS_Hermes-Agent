@@ -6,7 +6,8 @@ year: 2026
 score: 7
 rubric: {A: 2, B: 2, C: 0, D: 2, E: 1}
 axis: [Evaluation]
-status: screened
+status: fit
+gap: evaluation-run-protocols
 screened: 2026-12-24
 source: https://arxiv.org/abs/2612.35738
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.35738/paper.pdf
@@ -35,3 +36,4 @@ Evaluation/Datasets axis: decides which multi-hop sets can separate retrieval va
 
 ## Status log
 - 2026-12-24 screened
+- 2026-12-28 fit → [[evaluation-run-protocols]]

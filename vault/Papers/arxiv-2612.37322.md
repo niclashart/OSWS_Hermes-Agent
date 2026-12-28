@@ -6,7 +6,8 @@ year: 2026
 score: 8
 rubric: {A: 2, B: 2, C: 2, D: 1, E: 1}
 axis: [Retrieval]
-status: screened
+status: fit
+gap: query-decomposition
 screened: 2026-12-24
 source: https://arxiv.org/abs/2612.37322
 pdf: https://github.com/niclashart/OSWS_Hermes-Agent/blob/main/papers/arxiv-2612.37322/paper.pdf
@@ -35,3 +36,4 @@ Retrieval axis; `retrieval_multihop` exists, but title/label-matched entity expa
 
 ## Status log
 - 2026-12-24 screened
+- 2026-12-28 fit → [[query-decomposition]]
