@@ -396,3 +396,4 @@ date,id,source,title,score,A,B,C,D,E,decision,reason
 2026-12-27,arxiv-2612.39217,s2-citer:RAGAS,"BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning",5,1,1,0,1,2,logged,"B=1: single dataset BioASQ 13b, RAG vs LLM-only; C=0: no code link"
 2026-12-27,arxiv-2612.39353,s2-citer:RAGAS,"Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",2,0,1,0,1,0,logged,"A=0: recursive self-improvement platform, no RAG pipeline"
 2026-12-27,arxiv-2612.36294,s2-citer:RAGAS,"Aligning Rule-Governed Agents and Their Evaluation",3,1,1,0,1,0,logged,"E=0: role-aligned verification with human recheck; C=0: no code link"
+2026-12-28,arxiv-2612.39862,s2-citer:ARES,"DevMem: An Efficient On-Device Personal Memory System for Smartphones",7,2,2,0,2,1,relevant,"B=2: FingerTip-20K + self-collected set, baselines incl. A-Mem (+7.50 pp acc.); C=0: no code link; E=1: new indexing component"
