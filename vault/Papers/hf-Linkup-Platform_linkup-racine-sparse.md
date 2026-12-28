@@ -32,3 +32,4 @@ The collector slot line is not usable: this is a `SparseEncoder`, not a dense em
 ## Status log
 - 2026-12-23 screened
 - 2026-12-28 fit → [[learned-sparse-retrieval]]
+- 2026-12-28 impl-check: NIMBF missing, Blueprint missing

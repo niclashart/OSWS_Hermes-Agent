@@ -37,3 +37,4 @@ Retrieval axis, graph retrieval gap; not expressible today.
 ## Status log
 - 2026-12-24 screened
 - 2026-12-28 fit → [[graph-retrieval]]
+- 2026-12-28 impl-check: NIMBF missing, Blueprint missing

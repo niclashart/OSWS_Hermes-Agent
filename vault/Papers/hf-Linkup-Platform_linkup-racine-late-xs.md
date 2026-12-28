@@ -33,3 +33,4 @@ Slot: `embedding_models: huggingface:Linkup-Platform/linkup-racine-late-xs`.
 - 2026-12-22 screened
 - 2026-12-28 fit → [[late-interaction-retrieval]]
 - 2026-12-28 correction: the `embedding_models:` slot line does not apply, this is a multi-vector model
+- 2026-12-28 impl-check: NIMBF missing, Blueprint missing

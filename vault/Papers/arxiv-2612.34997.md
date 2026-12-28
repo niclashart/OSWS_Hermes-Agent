@@ -35,3 +35,4 @@ Not expressible: `reranker_model` only takes `huggingface:` cross-encoders (gap 
 ## Status log
 - 2026-12-25 screened
 - 2026-12-28 fit → [[llm-reranker-cascade]]
+- 2026-12-28 impl-check: NIMBF missing, Blueprint missing

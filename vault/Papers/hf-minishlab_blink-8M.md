@@ -31,3 +31,4 @@ Slot: `embedding_models: huggingface:minishlab/blink-8M`.
 ## Status log
 - 2026-12-22 screened
 - 2026-12-28 proposed: proposals/hf-minishlab_blink-8M/config.yaml
+- 2026-12-28 impl-check: NIMBF exists, Blueprint missing
