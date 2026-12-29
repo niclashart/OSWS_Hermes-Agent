@@ -106,7 +106,7 @@ Enterprise_RAG_Blueprint (the RAG system) already has the functionality; if not,
 0. The pre-script `radar-impl.py` has already pulled, selected the candidates (score >= 8 or `status: fit`,
    screened in the last 7 days, not checked before) and refreshed read-only mirrors in `.cache/repos/`.
    Its output above lists the candidates and the current state of both repos:
-   RAG-NIMBF `main` only; Enterprise_RAG_Blueprint `main` plus every other branch (files differing from `main`).
+   RAG-NIMBF `dev` only; Enterprise_RAG_Blueprint `main` plus every other branch (files differing from `main`).
 1. For each candidate read `papers/<id>/summary.md` (and `https://arxiv.org/html/<arxiv-id>` for method details).
    Decide per repo whether it is relevant at all: RAG-NIMBF = something to benchmark/evaluate (new axis value,
    component, metric, dataset adapter); Blueprint = something the production RAG system should do
@@ -114,7 +114,7 @@ Enterprise_RAG_Blueprint (the RAG system) already has the functionality; if not,
 2. Existence check per relevant repo — search before you propose, and record the commands you ran:
    - `git -C .cache/repos/<repo> grep -n -i -E '<2-4 technique terms>' <ref> -- '*.py' '*.j2' '*.yaml'`
    - `git -C .cache/repos/<repo> show <ref>:<path>` to read the hits and the files you would change.
-   RAG-NIMBF: ref `main` only. Blueprint: `main` **and** each branch from the pre-script output.
+   RAG-NIMBF: ref `dev` only. Blueprint: `main` **and** each branch from the pre-script output.
    Verdict per repo: `exists` (where, file:line), `partial` (what is missing), `missing`, or `not-applicable`.
 3. Write a full proposal only if the verdict is `missing` or `partial` **and** the paper's evidence is strong
    (quantitative gain over a relevant baseline, feasible on consumer GPU / Ollama). At most 3 full proposals per run,
@@ -124,7 +124,7 @@ Enterprise_RAG_Blueprint (the RAG system) already has the functionality; if not,
    ---
    paper: <id>
    week: <YYYY-Www>
-   rag-nimbf: {verdict: <exists|partial|missing|not-applicable>, ref: main@<sha>}
+   rag-nimbf: {verdict: <exists|partial|missing|not-applicable>, ref: dev@<sha>}
    blueprint: {verdict: <...>, ref: <branch>@<sha>}
    ---
    # <title>
