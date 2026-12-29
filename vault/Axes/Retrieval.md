@@ -25,3 +25,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.36692]] — LLM-free entity walk: +10 pp Recall@5 on titled corpora, not on news (9)
 - [[arxiv-2612.30020]] — KNIT: entity-graph set selection of top-k plus one LLM keep-call (7)
 - [[arxiv-2612.40121]] — Dual-index triplet retrieval, GraphRAG without graph database (7)
+- [[arxiv-2612.42790]] — Salience-based compression of ColPali-style page indexes to 64 vectors per page (7)
