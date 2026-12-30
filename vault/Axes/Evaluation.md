@@ -60,3 +60,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.35738]] — evidence ladder: HotpotQA, NQ, PopQA are retrieval-saturated (7)
 - [[arxiv-2612.34986]] — Rashomon Recall: benchmark choice decides which memory system wins (8)
 - [[arxiv-2612.34434]] — HeadAxis: contextual hallucination detection from attention-head probes (7)
+- [[arxiv-2612.43880]] — ProvGauge: closed-book, judge-panel and equal-token-baseline audit with measured error rates (9)

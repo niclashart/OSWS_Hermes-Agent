@@ -100,3 +100,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.33889]] — Query-biased snippets rarely beat full documents; precomputed summaries keep most accuracy (7)
 - [[arxiv-2612.39862]] — DevMem: embed only anchor records, encode the rest on demand at query time (7)
 - [[arxiv-2612.42831]] — PoisonTEB + HEART: embedding geometry predicts corpus-poisoning susceptibility (7)
+- [[arxiv-2612.44477]] — Retrieval as a trained sparse-attention layer inside the generator (ReLay-LM) (7)

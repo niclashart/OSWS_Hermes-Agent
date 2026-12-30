@@ -27,3 +27,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[hf-Linkup-Platform_linkup-racine-late-xs]] — 17M-parameter (3.9M non-embedding) multi-vector retriever; tiny model with competitive BEIR-15 nDCG@10 vs 17M-33M late-interaction peers. (8)
 - [[hf-minishlab_blink-8M]] — Static (no-transformer) embedding model, 30,000×256 table, mean pooling; best of its size class on MTEB retrieval; CPU-fast baseline. (9)
 - [[hf-Linkup-Platform_linkup-racine-dense]] — 149M BM25-normalized dense encoder, BEIR-15 nDCG@10 56.2, 2x faster encoding, Apache-2.0 (8)
+- [[hf-minishlab_blink-code-16M]] — Static 16M code-retrieval embedder, CPU-fast (9)

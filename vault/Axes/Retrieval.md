@@ -26,3 +26,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.30020]] — KNIT: entity-graph set selection of top-k plus one LLM keep-call (7)
 - [[arxiv-2612.40121]] — Dual-index triplet retrieval, GraphRAG without graph database (7)
 - [[arxiv-2612.42790]] — Salience-based compression of ColPali-style page indexes to 64 vectors per page (7)
+- [[arxiv-2612.45681]] — Exact title-mention expansion with reserved tail slots for two-hop retrieval (8)
