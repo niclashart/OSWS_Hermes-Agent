@@ -28,3 +28,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.42790]] — Salience-based compression of ColPali-style page indexes to 64 vectors per page (7)
 - [[arxiv-2612.45681]] — Exact title-mention expansion with reserved tail slots for two-hop retrieval (8)
 - [[arxiv-2612.48768]] — Dual-plane spherical-code + lexical Bloom retrieval with generator self-reranking (9)
+- [[arxiv-2612.50164]] — Boolean slot scoring over a frozen sparse index (7)

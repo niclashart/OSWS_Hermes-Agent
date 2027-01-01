@@ -101,3 +101,5 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.39862]] — DevMem: embed only anchor records, encode the rest on demand at query time (7)
 - [[arxiv-2612.42831]] — PoisonTEB + HEART: embedding geometry predicts corpus-poisoning susceptibility (7)
 - [[arxiv-2612.44477]] — Retrieval as a trained sparse-attention layer inside the generator (ReLay-LM) (7)
+- [[arxiv-2612.49484]] — retrieval gains can vanish after conformal filtering (8)
+- [[arxiv-2612.50226]] — applicability filter branch on a reranker for memory (8)

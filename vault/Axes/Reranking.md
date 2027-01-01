@@ -49,3 +49,4 @@ Back to [[RAG Radar]] · capabilities: see `reference/nimbf-capabilities.md`
 - [[arxiv-2612.34997]] — OVHead: training-free LLM reranking via OV-circuit attribution (9)
 - [[arxiv-2612.40094]] — Rerank a hybrid top-50/100 pool under a token budget; zero-shot MiniLM suffices (7)
 - [[arxiv-2612.45640]] — Unjudged-passage bias in reranker benchmarks; "needed" vs "relevant" wording for multi-hop (7)
+- [[arxiv-2612.49492]] — history-aware marginal-gain cross-encoder (7)
